@@ -37,20 +37,34 @@ cd website/dist && python -m http.server 8787   # vista previa en :8787
    .\deploy.ps1 -RemoteUrl https://github.com/<tuusuario>/casainteligente.git
    ```
    (hace build → verify → commit → push; requiere git configurado y acceso push)
-3. En https://app.netlify.com → *Add new site* → *Import an existing project* → GitHub → el repo.
+3. En https://app.netlify.com → _Add new site_ → _Import an existing project_ → GitHub → el repo.
    Netlify detecta `netlify.toml` automáticamente (`python website/build.py` + publish `website/dist`).
-4. *Deploy site*. URL pública: `https://<nombre>.netlify.app`.
+4. _Deploy site_. URL pública: `https://<nombre>.netlify.app`.
+
+## Despliegue en GitHub Pages (alternativa gratuita)
+
+Si no usas Netlify, el repo incluye `.github/workflows/pages.yml`: en cada push a `main`
+construye el sitio con `website/pages_build.py` (antepone `/<repo>` a las rutas absolutas y
+genera `.nojekyll`) y lo publica en Pages.
+
+1. Sube el repo a GitHub.
+2. Repo → _Settings → Pages_ → _Source: GitHub Actions_.
+3. Push a `main` → el workflow `Deploy to GitHub Pages` crea la URL
+   `https://<usuario>.github.io/<repo>/`.
+
+Limitaciones: los formularios Netlify (newsletter, contacto) no funcionan en Pages
+(static hosting, sin backend); el resto del sitio es 100% estático.
 
 ## Configuración post-deploy (sustituir placeholders)
 
-| Variable / dato | Dónde | Cómo |
-|---|---|---|
-| Enlaces afiliado `amzn.to/ejemplo-*` | `website/data/sample-products.json` | Sustituir por tus enlaces reales de Amazon Associates ES |
-| Precios aproximados | idem | Actualizar o generarlos con Keepa |
-| `site_url` | `website/data/sample-products.json` → `site_config.site_url` | `https://casainteligente.es` (o el dominio Netlify) |
-| GA4 Measurement ID | `.env` + `base.html` | Añadir el snippet de gtag con tu ID |
-| Aviso legal / privacidad | `legal/*.md` | Revisar con asesor legal ANTES de publicar |
-| Author name & socials | `site_config` | Tu nombre y handles reales |
+| Variable / dato                      | Dónde                                                        | Cómo                                                     |
+| ------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------------- |
+| Enlaces afiliado `amzn.to/ejemplo-*` | `website/data/sample-products.json`                          | Sustituir por tus enlaces reales de Amazon Associates ES |
+| Precios aproximados                  | idem                                                         | Actualizar o generarlos con Keepa                        |
+| `site_url`                           | `website/data/sample-products.json` → `site_config.site_url` | `https://casainteligente.es` (o el dominio Netlify)      |
+| GA4 Measurement ID                   | `.env` + `base.html`                                         | Añadir el snippet de gtag con tu ID                      |
+| Aviso legal / privacidad             | `legal/*.md`                                                 | Revisar con asesor legal ANTES de publicar               |
+| Author name & socials                | `site_config`                                                | Tu nombre y handles reales                               |
 
 ## Automatizaciones (Google Sheets + Apps Script)
 
