@@ -11,6 +11,7 @@ Uso:  python build.py
 
 import html as html_lib
 import json
+import os
 import re
 import shutil
 from datetime import date
@@ -38,6 +39,8 @@ with open(DATA_FILE, encoding="utf-8") as f:
     DATA = json.load(f)
 
 SITE = DATA["site_config"]
+# Permite sobreescribir la URL pública sin tocar la data (p.ej. en GitHub Pages).
+SITE["site_url"] = os.environ.get("SITE_URL", SITE["site_url"]).rstrip("/")
 CATEGORIES = DATA["categories"]
 env = Environment(loader=FileSystemLoader(str(TEMPLATES)), autoescape=True)
 env.globals["range"] = range
