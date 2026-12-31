@@ -57,14 +57,22 @@ Limitaciones: los formularios Netlify (newsletter, contacto) no funcionan en Pag
 
 ## Configuración post-deploy (sustituir placeholders)
 
-| Variable / dato                      | Dónde                                                        | Cómo                                                     |
-| ------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------------- |
-| Enlaces afiliado `amzn.to/ejemplo-*` | `website/data/sample-products.json`                          | Sustituir por tus enlaces reales de Amazon Associates ES |
-| Precios aproximados                  | idem                                                         | Actualizar o generarlos con Keepa                        |
-| `site_url`                           | `website/data/sample-products.json` → `site_config.site_url` | `https://casainteligente.es` (o el dominio Netlify)      |
-| GA4 Measurement ID                   | `.env` + `base.html`                                         | Añadir el snippet de gtag con tu ID                      |
-| Aviso legal / privacidad             | `legal/*.md`                                                 | Revisar con asesor legal ANTES de publicar               |
-| Author name & socials                | `site_config`                                                | Tu nombre y handles reales                               |
+| Variable / dato                          | Dónde                                                        | Cómo                                                                                                                                             |
+| ---------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ~~Enlaces afiliado `amzn.to/ejemplo-*`~~ | `website/data/sample-products.json`                          | ✅ Aplicado (2026-12-31): ASINs verificados en amazon.es con tag `casainteligente01-21`; modelos descatalogados llevan enlace de búsqueda tagged |
+| Precios aproximados                      | idem                                                         | Actualizar o generarlos con Keepa                                                                                                                |
+| `site_url`                               | `website/data/sample-products.json` → `site_config.site_url` | `https://casainteligente.es` (o el dominio Netlify)                                                                                              |
+| GA4 Measurement ID                       | `.env` + `base.html`                                         | Añadir el snippet de gtag con tu ID                                                                                                              |
+| Aviso legal / privacidad                 | `legal/*.md`                                                 | Revisar con asesor legal ANTES de publicar                                                                                                       |
+| Author name & socials                    | `site_config`                                                | Tu nombre y handles reales                                                                                                                       |
+
+> Nota sobre ASINs: al verificar en amazon.es (dic 2026), varios modelos
+> recomendados estaban descatalogados o vendidos vía búsqueda (Roborock S8 Pro
+> Ultra, Dreame L20 Ultra, Conga 9090 IA, Roborock Q8 Max, Cosori Premium II,
+> Cosori Lite 3.8L, Ninja Foodi FT102EU, Cecofry Compact, Jura WE8, tado v3).
+> Esos llevan enlace de búsqueda tagged en vez de dp/ASIN directo. Para una
+> autoridad editorial real conviene actualizar las reviews a modelos vigentes
+> (precios, especificaciones y pros/contras son orientativos, no datos en vivo).
 
 ## Automatizaciones (Google Sheets + Apps Script)
 

@@ -55,21 +55,21 @@
         "top_pro": "Limpieza y mantenimiento 100% automáticos",
         "top_con": "Precio muy elevado (~1200€)",
         "review_url": "/mejor-aspiradora-robot/roborock-s8-pro-ultra",
-        "affiliate_url": "https://amzn.to/ejemplo-roborock-s8",
+        "affiliate_url": "https://www.amazon.es/s?k=Roborock+S8+Pro+Ultra&tag=casainteligente01-21",
         "alternatives": [
           {
             "name": "Dreame L20 Ultra",
             "price": "999€",
             "rating": 4.7,
             "specs_values": ["7000 Pa", "LiDAR + Cámara", "Base todo-en-uno"],
-            "url": "https://amzn.to/ejemplo-dreame-l20"
+            "url": "https://www.amazon.es/s?k=Dreame+L20+Ultra&tag=casainteligente01-21"
           },
           {
             "name": "Ecovacs Deebot X2 Omni",
             "price": "1099€",
             "rating": 4.6,
             "specs_values": ["8000 Pa", "LiDAR + Cámara", "Base todo-en-uno"],
-            "url": "https://amzn.to/ejemplo-ecovacs-x2"
+            "url": "https://www.amazon.es/dp/B0CDLW7T16?tag=casainteligente01-21"
           }
         ]
       },
@@ -82,7 +82,7 @@
           "image_alt": "Xiaomi X20+ en suelo",
           "key_specs": ["6000 Pa", "LiDAR", "Base autovaciado", "App Xiaomi Home", "180 min"],
           "review_url": "/mejor-aspiradora-robot/xiaomi-x20-plus",
-          "affiliate_url": "https://amzn.to/ejemplo-xiaomi-x20"
+          "affiliate_url": "https://www.amazon.es/dp/B0CTCXKL52?tag=casainteligente01-21"
         },
         {
           "badge": "💡 Mejor <300€",
@@ -92,7 +92,7 @@
           "image_alt": "Cecotec Conga 9090",
           "key_specs": ["3000 Pa", "Láser", "Fregado vibrante", "App Cecotec", "160 min"],
           "review_url": "/mejor-aspiradora-robot/cecotec-conga-9090",
-          "affiliate_url": "https://amzn.to/ejemplo-conga-9090"
+          "affiliate_url": "https://www.amazon.es/s?k=Conga+9090+IA&tag=casainteligente01-21"
         },
         {
           "badge": "🐕 Mejor para Mascotas",
@@ -102,7 +102,7 @@
           "image_alt": "Roborock Q8 Max+ recogiendo pelo",
           "key_specs": ["5500 Pa", "LiDAR", "Cepillo anti-enredo", "Base autovaciado", "240 min"],
           "review_url": "/mejor-aspiradora-robot/roborock-q8-max-plus",
-          "affiliate_url": "https://amzn.to/ejemplo-q8-max"
+          "affiliate_url": "https://www.amazon.es/s?k=Roborock+Q8+Max&tag=casainteligente01-21"
         }
       ],
       "guides": [
@@ -206,21 +206,21 @@
         "top_pro": "Cocinas 2 platos a la vez, listos juntos",
         "top_con": "Grande (necesitas espacio encimera), precio ~230€",
         "review_url": "/mejor-freidora-aire/ninja-foodi-dual-zone",
-        "affiliate_url": "https://amzn.to/ejemplo-ninja-dual",
+        "affiliate_url": "https://www.amazon.es/dp/B09DGBJN2C?tag=casainteligente01-21",
         "alternatives": [
           {
             "name": "Cosori Premium II 5.5L",
             "price": "119€",
             "rating": 4.7,
             "specs_values": ["5.5L", "1700W", "11 programas", "Ventana", "App VeSync"],
-            "url": "https://amzn.to/ejemplo-cosori-55"
+            "url": "https://www.amazon.es/s?k=Cosori+Premium+II+5.5L&tag=casainteligente01-21"
           },
           {
             "name": "Philips Series 3000 XL 6.2L",
             "price": "149€",
             "rating": 4.6,
             "specs_values": ["6.2L", "2000W", "RapidAir", "App NutriU", "Compacta"],
-            "url": "https://amzn.to/ejemplo-philips-3000"
+            "url": "https://www.amazon.es/dp/B08WJBVM5G?tag=casainteligente01-21"
           }
         ]
       },
@@ -233,7 +233,7 @@
           "image_alt": "Cosori Lite 3.8L en cocina pequeña",
           "key_specs": ["3.8L", "1500W", "9 programas", "Ventana", "App VeSync"],
           "review_url": "/mejor-freidora-aire/cosori-lite-38",
-          "affiliate_url": "https://amzn.to/ejemplo-cosori-lite"
+          "affiliate_url": "https://www.amazon.es/s?k=Cosori+Lite+3.8L&tag=casainteligente01-21"
         },
         {
           "badge": "🏆 Mejor Horno (10L+)",
@@ -243,7 +243,7 @@
           "image_alt": "Ninja Foodi horno 10L pollo asado",
           "key_specs": ["10L", "10 funciones", "2400W", "Sonda temperatura", "2 bandejas"],
           "review_url": "/mejor-freidora-aire/ninja-foodi-horno-10l",
-          "affiliate_url": "https://amzn.to/ejemplo-ninja-horno"
+          "affiliate_url": "https://www.amazon.es/s?k=Ninja+Foodi+FT102EU&tag=casainteligente01-21"
         },
         {
           "badge": "💰 Mejor <60€",
@@ -253,7 +253,7 @@
           "image_alt": "Cecotec Cecofry Compact pequeña",
           "key_specs": ["2.5L", "1200W", "8 programas", "Muy compacta", "Precio imbatible"],
           "review_url": "/mejor-freidora-aire/cecotec-cecofry-compact",
-          "affiliate_url": "https://amzn.to/ejemplo-cecofry-compact"
+          "affiliate_url": "https://www.amazon.es/s?k=Cecofry+Compact+2.5L&tag=casainteligente01-21"
         }
       ],
       "guides": [
@@ -339,14 +339,14 @@
         "top_pro": "Espuma de leche automática nivel barista",
         "top_con": "Depósito agua 1.8L algo justo para oficina",
         "review_url": "/mejor-cafetera-superautomatica/delonghi-dinamica-plus",
-        "affiliate_url": "https://amzn.to/ejemplo-dinamica-plus",
+        "affiliate_url": "https://www.amazon.es/dp/B0CHYKNH5G?tag=casainteligente01-21",
         "alternatives": [
           {
             "name": "Jura E8",
             "price": "950€",
             "rating": 4.9,
             "specs_values": ["P.E.P.®", "Fine Foam", "App J.O.E.®", "15 bar", "Suiza"],
-            "url": "https://amzn.to/ejemplo-jura-e8"
+            "url": "https://www.amazon.es/dp/B0GXBSJY1S?tag=casainteligente01-21"
           },
           {
             "name": "Saeco Xelsis",
@@ -359,7 +359,7 @@
               "App",
               "Grupo extraíble"
             ],
-            "url": "https://amzn.to/ejemplo-saeco-xelsis"
+            "url": "https://www.amazon.es/dp/B09BVPF7R6?tag=casainteligente01-21"
           }
         ]
       },
@@ -378,7 +378,7 @@
             "Compacta"
           ],
           "review_url": "/mejor-cafetera-superautomatica/delonghi-magnifica-s",
-          "affiliate_url": "https://amzn.to/ejemplo-magnifica-s"
+          "affiliate_url": "https://www.amazon.es/dp/B00400OMU0?tag=casainteligente01-21"
         },
         {
           "badge": "🏆 Mejor Oficina / Uso Alto",
@@ -394,7 +394,7 @@
             "Mantenimiento automático"
           ],
           "review_url": "/mejor-cafetera-superautomatica/jura-we8-oficina",
-          "affiliate_url": "https://amzn.to/ejemplo-jura-we8"
+          "affiliate_url": "https://www.amazon.es/s?k=Jura+WE8&tag=casainteligente01-21"
         }
       ],
       "guides": [
@@ -482,21 +482,21 @@
         "top_pro": "Ahorro real demostrado 20-30% gas",
         "top_con": "Instalación requiere manipular cables caldera (o contratar)",
         "review_url": "/mejor-domiotica/tado-termostato-v3",
-        "affiliate_url": "https://amzn.to/ejemplo-tado-v3",
+        "affiliate_url": "https://www.amazon.es/s?k=tado+termostato+inteligente&tag=casainteligente01-21",
         "alternatives": [
           {
             "name": "Netatmo Termostato Inteligente",
             "price": "159€",
             "rating": 4.6,
             "specs_values": ["HomeKit nativo", "OpenTherm", "Programación", "Sin hub"],
-            "url": "https://amzn.to/ejemplo-netatmo-termo"
+            "url": "https://www.amazon.es/dp/B0G918YJN3?tag=casainteligente01-21"
           },
           {
             "name": "Shelly TRV (Cabezal Termostático)",
             "price": "45€/ud",
             "rating": 4.7,
             "specs_values": ["Por radiador", "Zigbee/Matter", "Sin hub", "Muy barato"],
-            "url": "https://amzn.to/ejemplo-shelly-trv"
+            "url": "https://www.amazon.es/dp/B0H8Y7KJT3?tag=casainteligente01-21"
           }
         ]
       },
@@ -515,7 +515,7 @@
             "20-25€"
           ],
           "review_url": "/mejor-domiotica/sensor-fugas-agua",
-          "affiliate_url": "https://amzn.to/ejemplo-sensor-fugas"
+          "affiliate_url": "https://www.amazon.es/dp/B0H3QG45XL?tag=casainteligente01-21"
         },
         {
           "badge": "⚡ Enchufe Inteligente Pack 4",
@@ -531,7 +531,7 @@
             "~10€/ud"
           ],
           "review_url": "/mejor-domiotica/enchufes-inteligentes-pack",
-          "affiliate_url": "https://amzn.to/ejemplo-enchufes-pack"
+          "affiliate_url": "https://www.amazon.es/dp/B09BFT7NZJ?tag=casainteligente01-21"
         }
       ],
       "guides": [
@@ -610,7 +610,7 @@
       "price_updated": "Enero 2026",
       "price_history_url": "https://keepa.com/#!/product/123456789",
       "store": "Amazon.es",
-      "affiliate_url": "https://amzn.to/ejemplo-roborock-s8-pro-ultra",
+      "affiliate_url": "https://www.amazon.es/s?k=Roborock+S8+Pro+Ultra&tag=casainteligente01-21",
       "alternative_store": "PcComponentes",
       "alternative_url": "https://pccomponentes.com/ejemplo",
       "badges": [{ "type": "best", "text": "🏆 TOP PREMIUM" }],
@@ -622,7 +622,7 @@
         { "label": "Autonomía", "value": "240 min" }
       ],
       "stores": [
-        { "name": "Amazon.es", "price": "1.199€", "url": "https://amzn.to/ejemplo-roborock-s8" },
+        { "name": "Amazon.es", "price": "1.199€", "url": "https://www.amazon.es/s?k=Roborock+S8+Pro+Ultra&tag=casainteligente01-21" },
         { "name": "PcComponentes", "price": "1.179€", "url": "https://pccomponentes.com/ejemplo" },
         { "name": "El Corte Inglés", "price": "1.249€", "url": "https://elcorteingles.es/ejemplo" }
       ],
@@ -698,21 +698,21 @@
           "price": "999€",
           "rating": 4.7,
           "specs_values": ["7000", "LiDAR + Cámara", "Todo-en-uno"],
-          "url": "https://amzn.to/ejemplo-dreame-l20"
+          "url": "https://www.amazon.es/s?k=Dreame+L20+Ultra&tag=casainteligente01-21"
         },
         {
           "name": "Ecovacs Deebot X2 Omni",
           "price": "1.099€",
           "rating": 4.6,
           "specs_values": ["8000", "LiDAR + Cámara", "Todo-en-uno"],
-          "url": "https://amzn.to/ejemplo-ecovacs-x2"
+          "url": "https://www.amazon.es/dp/B0CDLW7T16?tag=casainteligente01-21"
         },
         {
           "name": "Roborock Q8 Max+",
           "price": "549€",
           "rating": 4.7,
           "specs_values": ["5500", "LiDAR", "Autovaciado"],
-          "url": "https://amzn.to/ejemplo-q8-max"
+          "url": "https://www.amazon.es/s?k=Roborock+Q8+Max&tag=casainteligente01-21"
         }
       ],
       "verdict_badge": "⭐ COMPRA MAESTRA",

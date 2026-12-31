@@ -353,7 +353,7 @@ def main():
             "rating": 4.7,
             "summary": "El rival directo del Roborock S8 Pro Ultra: 7000 Pa, LiDAR + cámara y base todo-en-uno por ~1000€.",
             "key_specs": ["7000 Pa", "LiDAR + Cámara", "Base todo-en-uno"],
-            "affiliate_url": "https://amzn.to/ejemplo-dreame-l20",
+            "affiliate_url": "https://www.amazon.es/s?k=Dreame+L20+Ultra&tag=casainteligente01-21",
             "badge": "🥊 Rival directo",
         }
     ]
