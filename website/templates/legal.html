@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container" style="max-width: 860px; padding: 2rem 1rem;">
+    <h1 class="section-title">{{ legal_title }}</h1>
+    <p class="section-subtitle">Documento legal de {{ site_name }} — última revisión: {{ last_revision }}</p>
+    <div class="legal-content" style="line-height: 1.7; color: var(--color-text, #1f2937);">
+        {{ legal_content }}
+    </div>
+    <p style="margin-top: 2rem;"><a href="/" class="btn btn-outline">Volver al inicio</a></p>
+</div>
+{% endblock %}

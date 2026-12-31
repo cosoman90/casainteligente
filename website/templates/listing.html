@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content %}
+<nav class="breadcrumb" aria-label="Ruta de navegación">
+    <div class="container">
+        <ol class="breadcrumb-list">
+            <li><a href="/">Inicio</a></li>
+            <li aria-current="page">Categorías</li>
+        </ol>
+    </div>
+</nav>
+
+<section class="featured-categories" aria-labelledby="categories-title">
+    <div class="container">
+        <header class="section-header">
+            <h1 id="categories-title" class="section-title">Todas las Categorías</h1>
+            <p class="section-subtitle">Análisis honestos, actualizados y sin filtros</p>
+        </header>
+        <div class="categories-grid">
+            {% for category in all_categories %}
+            <article class="category-card">
+                <div class="category-icon" aria-hidden="true">{{ category.icon }}</div>
+                <h2 class="category-name">{{ category.name }}</h2>
+                <p class="category-count">{{ category.analyzed_count }} productos analizados • {{ category.guides_count }} guías</p>
+                <p class="category-desc">{{ category.description }}</p>
+                <a href="/categorias/{{ category.slug }}" class="category-link" aria-label="Ver guías de {{ category.name }}">
+                    <span>Ver análisis y guías</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

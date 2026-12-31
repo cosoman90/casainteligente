@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+<nav class="breadcrumb" aria-label="Ruta de navegación">
+    <div class="container">
+        <ol class="breadcrumb-list">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/categorias/{{ stub.category_slug }}">{{ stub.category_name }}</a></li>
+            <li aria-current="page">{{ stub.title }}</li>
+        </ol>
+    </div>
+</nav>
+
+<div class="container" style="max-width: 860px; padding: 2rem 1rem;">
+    <span class="product-category-badge">{{ stub.category_name }}</span>
+    <h1 class="product-title" style="margin-top: 0.5rem;">{{ stub.title }}</h1>
+    <div class="product-rating-large" aria-label="Puntuación {{ stub.rating }} de 5" style="margin: 0.75rem 0;">
+        <span class="rating-value">★ {{ stub.rating }}/5</span>
+        <span class="rating-count">— resumen basado en especificaciones y opiniones de usuarios</span>
+    </div>
+
+    {% if stub.badge %}<span class="badge best" style="display:inline-block; margin-bottom: 1rem;">{{ stub.badge }}</span>{% endif %}
+
+    <p class="product-summary-large">{{ stub.summary }}</p>
+
+    {% if stub.key_specs %}
+    <div class="top-pick-specs" style="margin: 1rem 0;">
+        {% for spec in stub.key_specs %}
+        <span class="spec-tag">{{ spec }}</span>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    <p style="background: var(--color-surface, #f9fafb); border-left: 4px solid var(--color-primary, #2563eb); padding: 1rem; border-radius: 8px; line-height: 1.6;">
+        <strong>Análisis detallado en preparación.</strong> Estamos realizando la prueba completa de este modelo
+        (mínimo 40 horas de investigación y comparación con competidores). Mientras tanto, puedes ver el precio
+        actual en la tienda y consultar la
+        <a href="/categorias/{{ stub.category_slug }}">guía completa de la categoría</a>.
+    </p>
+
+    <div class="product-cta-group" style="margin: 1.5rem 0;">
+        <a href="{{ stub.affiliate_url }}" class="btn btn-primary btn-lg btn-affiliate" target="_blank" rel="nofollow sponsored noopener noreferrer">
+            Ver Precio
+        </a>
+        <a href="/categorias/{{ stub.category_slug }}" class="btn btn-secondary btn-lg">Ver la categoría completa</a>
+    </div>
+
+    <details class="faq-item" style="margin-top: 1.5rem;">
+        <summary>Divulgación de afiliados</summary>
+        <p>Los enlaces marcados como "Ver Precio" son enlaces de afiliado. Si compras a través de ellos, podemos ganar una comisión sin coste adicional para ti. <a href="/afiliados">Más información</a>.</p>
+    </details>
+</div>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+<nav class="breadcrumb" aria-label="Ruta de navegación">
+    <div class="container">
+        <ol class="breadcrumb-list">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/categorias/{{ stub.category_slug }}">{{ stub.category_name }}</a></li>
+            <li aria-current="page">Comparativa</li>
+        </ol>
+    </div>
+</nav>
+
+<div class="container" style="max-width: 860px; padding: 2rem 1rem;">
+    <h1 class="section-title">{{ stub.winner }} vs {{ stub.runner_up }}</h1>
+    <p class="section-subtitle">Comparativa directa en {{ stub.category_name }}</p>
+
+    <div class="comparison-products" style="display: flex; gap: 1.5rem; align-items: center; margin: 2rem 0;">
+        <div class="comp-product winner">
+            <span class="comp-label">Ganador</span>
+            <h2>{{ stub.winner }}</h2>
+            <div class="comp-score">{{ stub.winner_score }}/5</div>
+        </div>
+        <div class="comp-vs">vs</div>
+        <div class="comp-product">
+            <h2>{{ stub.runner_up }}</h2>
+            <div class="comp-score">{{ stub.runner_up_score }}/5</div>
+        </div>
+    </div>
+
+    <p class="comparison-verdict" style="font-size: 1.1rem; line-height: 1.7;">{{ stub.verdict }}</p>
+
+    <p style="background: var(--color-surface, #f9fafb); border-left: 4px solid var(--color-primary, #2563eb); padding: 1rem; border-radius: 8px; line-height: 1.6; margin-top: 1.5rem;">
+        Estamos ampliando esta comparativa con tablas de especificaciones completas y pruebas reales.
+        Mientras tanto, consulta la <a href="/categorias/{{ stub.category_slug }}">guía de {{ stub.category_name }}</a>.
+    </p>
+
+    <div class="product-cta-group" style="margin-top: 1.5rem;">
+        <a href="/categorias/{{ stub.category_slug }}" class="btn btn-primary">Ver Los Mejores de la categoría</a>
+    </div>
+</div>
+{% endblock %}

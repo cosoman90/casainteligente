@@ -1,0 +1,236 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+        <div class="hero-content">
+            <h1 id="hero-title" class="hero-title">
+                Encuentra los <span class="highlight">Mejores Productos</span> para Tu Hogar
+            </h1>
+            <p class="hero-subtitle">
+                Analizamos, comparamos y recomendamos productos basándonos en pruebas reales, 
+                opiniones de usuarios y relación calidad-precio. Ahorra tiempo y dinero.
+            </p>
+            <div class="hero-cta">
+                <a href="/mejores" class="btn btn-primary btn-lg">Ver Mejores Productos</a>
+                <a href="/categorias" class="btn btn-secondary btn-lg">Explorar Categorías</a>
+            </div>
+            <p class="hero-trust">+500 productos analizados • Guías actualizadas 2024 • 100% independiente</p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+            <div class="hero-cards">
+                <div class="hero-card">
+                    <span class="hero-card-badge">🏆 Top Pick</span>
+                    <h3>Mejor Aspiradora Robot</h3>
+                    <p class="rating">★★★★★ 4.8/5</p>
+                </div>
+                <div class="hero-card">
+                    <span class="hero-card-badge">💡 Elección Inteligente</span>
+                    <h3>Mejor Freidora de Aire</h3>
+                    <p class="rating">★★★★★ 4.7/5</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trust Signals -->
+<section class="trust-signals" aria-label="Señales de confianza">
+    <div class="container">
+        <div class="trust-grid">
+            <div class="trust-item">
+                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+                <h3>Análisis Independiente</h3>
+                <p>No aceptamos pagos por reseñas. Nuestras recomendaciones son 100% objetivas.</p>
+            </div>
+            <div class="trust-item">
+                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M12 6v6l4 2"/>
+                </svg>
+                <h3>Actualizado Constantemente</h3>
+                <p>Revisamos y actualizamos nuestras guías mensualmente con los últimos modelos.</p>
+            </div>
+            <div class="trust-item">
+                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+                <h3>Comunidad Activa</h3>
+                <p>Miles de lectores confían en nuestras recomendaciones cada mes.</p>
+            </div>
+            <div class="trust-item">
+                <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="2" y="3" width="20" height="14" rx="2"/>
+                    <path d="M8 21h8"/>
+                    <path d="M12 17v4"/>
+                </svg>
+                <h3>Comparativas Detalladas</h3>
+                <p>Tablas comparativas con especificaciones, pros, contras y precios.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Categories -->
+<section class="featured-categories" aria-labelledby="categories-title">
+    <div class="container">
+        <header class="section-header">
+            <h2 id="categories-title" class="section-title">Categorías Populares</h2>
+            <p class="section-subtitle">Explora nuestras guías por categoría</p>
+        </header>
+        <div class="categories-grid">
+            {% for category in featured_categories %}
+            <article class="category-card">
+                <div class="category-icon" aria-hidden="true">
+                    {{ category.icon }}
+                </div>
+                <h3 class="category-name">{{ category.name }}</h3>
+                <p class="category-count">{{ category.count }} productos analizados</p>
+                <a href="{{ category.url }}" class="category-link" aria-label="Ver guías de {{ category.name }}">
+                    <span>Ver guías</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </article>
+            {% endfor %}
+        </div>
+        <div class="section-cta">
+            <a href="/categorias" class="btn btn-outline">Ver Todas las Categorías</a>
+        </div>
+    </div>
+</section>
+
+<!-- Top Products -->
+<section class="top-products" aria-labelledby="top-products-title">
+    <div class="container">
+        <header class="section-header">
+            <h2 id="top-products-title" class="section-title">Los Mejores de Este Mes</h2>
+            <p class="section-subtitle">Nuestras recomendaciones principales actualizadas</p>
+        </header>
+        <div class="products-grid">
+            {% for product in top_products %}
+            <article class="product-card">
+                <div class="product-badge">{{ product.badge }}</div>
+                <div class="product-image" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <circle cx="8.5" cy="8.5" r="1.5"/>
+                        <path d="M21 15l-5-5L5 17"/>
+                    </svg>
+                </div>
+                <div class="product-content">
+                    <div class="product-meta">
+                        <span class="product-category">{{ product.category }}</span>
+                        <span class="product-rating" aria-label="Puntuación {{ product.rating }} de 5">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            {{ product.rating }}
+                        </span>
+                    </div>
+                    <h3 class="product-title">{{ product.title }}</h3>
+                    <p class="product-summary">{{ product.summary }}</p>
+                    <div class="product-footer">
+                        <span class="product-price">{{ product.price }}</span>
+                        <a href="{{ product.url }}" class="btn btn-sm btn-primary" aria-label="Ver análisis de {{ product.title }}">Ver Análisis</a>
+                    </div>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Latest Guides -->
+<section class="latest-guides" aria-labelledby="guides-title">
+    <div class="container">
+        <header class="section-header">
+            <h2 id="guides-title" class="section-title">Últimas Guías de Compra</h2>
+            <p class="section-subtitle">Aprende a elegir el mejor producto para ti</p>
+        </header>
+        <div class="guides-grid">
+            {% for guide in latest_guides %}
+            <article class="guide-card">
+                <div class="guide-image" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                        <polyline points="10 9 9 9 8 9"/>
+                    </svg>
+                </div>
+                <div class="guide-content">
+                    <span class="guide-category">{{ guide.category }}</span>
+                    <h3 class="guide-title">{{ guide.title }}</h3>
+                    <p class="guide-excerpt">{{ guide.excerpt }}</p>
+                    <div class="guide-meta">
+                        <time datetime="{{ guide.date }}">{{ guide.formatted_date }}</time>
+                        <span class="guide-read-time">{{ guide.read_time }} min lectura</span>
+                    </div>
+                    <a href="{{ guide.url }}" class="guide-link" aria-label="Leer guía: {{ guide.title }}">
+                        Leer guía completa
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+        <div class="section-cta">
+            <a href="/guias" class="btn btn-outline">Ver Todas las Guías</a>
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter Section -->
+<section class="newsletter-section" aria-labelledby="newsletter-title">
+    <div class="container">
+        <div class="newsletter-card">
+            <div class="newsletter-content">
+                <h2 id="newsletter-title" class="newsletter-title">No Te Pierdas las Mejores Ofertas</h2>
+                <p class="newsletter-text">Recibe cada semana nuestras mejores recomendaciones, ofertas exclusivas y guías de compra directamente en tu bandeja de entrada.</p>
+                <ul class="newsletter-benefits">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Guías de compra semanales</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Alertas de ofertas relámpago</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Comparativas exclusivas</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> 100% gratis, sin spam</li>
+                </ul>
+            </div>
+            <form class="newsletter-form-large" action="/gracias" method="POST" data-netlify="true" name="newsletter" aria-label="Suscripción newsletter">
+                <div class="form-group">
+                    <input type="hidden" name="form-name" value="newsletter">
+                    <label for="newsletter-email" class="visually-hidden">Tu email</label>
+                    <input type="email" id="newsletter-email" name="email" placeholder="tu@email.com" required aria-describedby="newsletter-note">
+                    <button type="submit" class="btn btn-primary btn-lg">Suscribirme Gratis</button>
+                </div>
+                <p id="newsletter-note" class="newsletter-note">Tu email está seguro. Política de privacidad. Cancela cuando quieras.</p>
+            </form>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Mobile nav toggle
+    document.addEventListener('DOMContentLoaded', function() {
+        const navToggle = document.querySelector('.nav-toggle');
+        const nav = document.querySelector('.nav');
+        
+        if (navToggle && nav) {
+            navToggle.addEventListener('click', function() {
+                const expanded = this.getAttribute('aria-expanded') === 'true';
+                this.setAttribute('aria-expanded', !expanded);
+                nav.classList.toggle('nav-open');
+            });
+        }
+    });
+</script>
+{% endblock %}

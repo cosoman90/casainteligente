@@ -1,0 +1,431 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Breadcrumb -->
+<nav class="breadcrumb" aria-label="Ruta de navegación">
+    <div class="container">
+        <ol class="breadcrumb-list">
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/categorias/{{ product.category_slug }}">{{ product.category }}</a></li>
+            <li aria-current="page">{{ product.title }}</li>
+        </ol>
+    </div>
+</nav>
+
+<!-- Product Header -->
+<header class="product-header" aria-labelledby="product-title">
+    <div class="container">
+        <div class="product-header-grid">
+            <div class="product-header-content">
+                <span class="product-category-badge">{{ product.category }}</span>
+                <h1 id="product-title" class="product-title">{{ product.title }}</h1>
+                <div class="product-rating-large" aria-label="Puntuación {{ product.rating }} de 5 estrellas">
+                    <div class="stars">
+                        {% for i in range(5) %}
+                        <svg class="star {% if i < product.rating %}filled{% endif %}" viewBox="0 0 24 24" fill="{% if i < product.rating %}currentColor{% else %}none{% endif %}" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        {% endfor %}
+                    </div>
+                    <span class="rating-value">{{ product.rating }}/5</span>
+                    <span class="rating-count">({{ product.review_count }} opiniones)</span>
+                </div>
+                <p class="product-summary-large">{{ product.summary }}</p>
+                
+                <!-- Quick Specs -->
+                <div class="quick-specs">
+                    {% for spec in product.quick_specs %}
+                    <div class="spec-item">
+                        <span class="spec-label">{{ spec.label }}</span>
+                        <span class="spec-value">{{ spec.value }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+                
+                <!-- CTA Buttons -->
+                <div class="product-cta-group">
+                    <a href="{{ product.affiliate_url }}" class="btn btn-primary btn-lg btn-affiliate" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label="Ver precio en {{ product.store }}">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="9" cy="21" r="1"/>
+                            <circle cx="20" cy="21" r="1"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                        </svg>
+                        Ver Precio en {{ product.store }}
+                    </a>
+                    {% if product.alternative_url %}
+                    <a href="{{ product.alternative_url }}" class="btn btn-secondary btn-lg" target="_blank" rel="nofollow sponsored noopener noreferrer">
+                        Ver en {{ product.alternative_store }}
+                    </a>
+                    {% endif %}
+                </div>
+                
+                <!-- Trust Badges -->
+                <div class="trust-badges">
+                    <span class="badge-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                        Análisis independiente
+                    </span>
+                    <span class="badge-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <path d="M8 21h8M12 17v4"/>
+                        </svg>
+                        Actualizado {{ product.last_updated }}
+                    </span>
+                    <span class="badge-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M21 10V6a2 2 0 0 0-2-2h-5a2 2 0 0 0-2 2v4M10 10a2 2 0 0 1 4 0v6a2 2 0 0 1-4 0v-6z"/>
+                        </svg>
+                        Dev. 30 días gratis
+                    </span>
+                </div>
+            </div>
+            
+            <!-- Product Image -->
+            <div class="product-image-wrapper" aria-hidden="true">
+                <div class="product-main-image">
+                    <svg viewBox="0 0 400 400" fill="none" stroke="#e5e7eb" stroke-width="2">
+                        <rect x="50" y="50" width="300" height="300" rx="12"/>
+                        <text x="200" y="190" text-anchor="middle" font-size="16" fill="#9ca3af">{{ product.image_alt }}</text>
+                        <text x="200" y="215" text-anchor="middle" font-size="14" fill="#9ca3af">Imagen del producto</text>
+                    </svg>
+                </div>
+                {% if product.badges %}
+                <div class="product-badges">
+                    {% for badge in product.badges %}
+                    <span class="badge {{ badge.type }}">{{ badge.text }}</span>
+                    {% endfor %}
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Quick Navigation -->
+<nav class="quick-nav" aria-label="Navegación rápida del análisis">
+    <div class="container">
+        <ul class="quick-nav-list">
+            <li><a href="#resumen">Resumen</a></li>
+            <li><a href="#pros-contras">Pros y Contras</a></li>
+            <li><a href="#caracteristicas">Características</a></li>
+            <li><a href="#comparativa">Comparativa</a></li>
+            <li><a href="#veredicto">Veredicto</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="product-main">
+    <div class="container">
+        <div class="product-layout">
+            <!-- Main Content -->
+            <article class="product-content" role="article">
+                <!-- Executive Summary -->
+                <section id="resumen" class="content-section executive-summary">
+                    <h2>Resumen Rápido</h2>
+                    <div class="summary-grid">
+                        <div class="summary-text">
+                            {{ product.executive_summary }}
+                        </div>
+                        <aside class="summary-box">
+                            <h3>Ideal para...</h3>
+                            <ul>
+                                {% for use_case in product.ideal_for %}
+                                <li>{{ use_case }}</li>
+                                {% endfor %}
+                            </ul>
+                            <h3>No recomendado si...</h3>
+                            <ul>
+                                {% for not_for in product.not_for %}
+                                <li>{{ not_for }}</li>
+                                {% endfor %}
+                            </ul>
+                        </aside>
+                    </div>
+                </section>
+                
+                <!-- Pros & Cons -->
+                <section id="pros-contras" class="content-section pros-cons">
+                    <h2>Lo Que Nos Gusta y Lo Que No</h2>
+                    <div class="pros-cons-grid">
+                        <div class="pros">
+                            <h3>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                Ventajas
+                            </h3>
+                            <ul>
+                                {% for pro in product.pros %}
+                                <li>{{ pro }}</li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <h3>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <line x1="18" y1="6" x2="6" y2="18"/>
+                                    <line x1="6" y1="6" x2="18" y2="18"/>
+                                </svg>
+                                Desventajas
+                            </h3>
+                            <ul>
+                                {% for con in product.cons %}
+                                <li>{{ con }}</li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Detailed Features -->
+                <section id="caracteristicas" class="content-section features">
+                    <h2>Análisis Detallado</h2>
+                    {% for feature in product.features %}
+                    <div class="feature-item">
+                        <div class="feature-header">
+                            <h3>{{ feature.title }}</h3>
+                            <div class="feature-score" aria-label="Puntuación {{ feature.score }}/10">
+                                <span class="score-value">{{ feature.score }}/10</span>
+                                <div class="score-bar">
+                                    <div class="score-fill" style="width: {{ feature.score * 10 }}%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <p>{{ feature.description }}</p>
+                        {% if feature.details %}
+                        <ul class="feature-details">
+                            {% for detail in feature.details %}
+                            <li>{{ detail }}</li>
+                            {% endfor %}
+                        </ul>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                </section>
+                
+                <!-- Comparison Table -->
+                <section id="comparativa" class="content-section comparison">
+                    <h2>Comparativa con Alternativas</h2>
+                    <div class="table-wrapper">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>Producto</th>
+                                    <th>Precio</th>
+                                    <th>Puntuación</th>
+                                    <th>{{ product.comparison_specs[0] if product.comparison_specs else 'Característica 1' }}</th>
+                                    <th>{{ product.comparison_specs[1] if product.comparison_specs|length > 1 else 'Característica 2' }}</th>
+                                    <th>{{ product.comparison_specs[2] if product.comparison_specs|length > 2 else 'Característica 3' }}</th>
+                                    <th>Ver</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="highlight-row">
+                                    <td><strong>{{ product.title }}</strong></td>
+                                    <td>{{ product.price }}</td>
+                                    <td>{{ product.rating }}/5</td>
+                                    {% for spec in product.specs_values[:3] %}
+                                    <td>{{ spec }}</td>
+                                    {% endfor %}
+                                    <td><a href="{{ product.affiliate_url }}" class="btn btn-sm btn-primary" target="_blank" rel="nofollow sponsored">Ver</a></td>
+                                </tr>
+                                {% for alt in product.alternatives %}
+                                <tr>
+                                    <td>{{ alt.name }}</td>
+                                    <td>{{ alt.price }}</td>
+                                    <td>{{ alt.rating }}/5</td>
+                                    {% for spec in alt.specs_values[:3] %}
+                                    <td>{{ spec }}</td>
+                                    {% endfor %}
+                                    <td><a href="{{ alt.url }}" class="btn btn-sm btn-outline" target="_blank" rel="nofollow sponsored">Ver</a></td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+                
+                <!-- Verdict -->
+                <section id="veredicto" class="content-section verdict">
+                    <h2>Nuestro Veredicto</h2>
+                    <div class="verdict-card">
+                        <div class="verdict-badge">{{ product.verdict_badge }}</div>
+                        <h3>{{ product.verdict_title }}</h3>
+                        <p>{{ product.verdict_text }}</p>
+                        <div class="verdict-cta">
+                            <a href="{{ product.affiliate_url }}" class="btn btn-primary btn-lg" target="_blank" rel="nofollow sponsored noopener noreferrer">
+                                Comprar {{ product.title }} al Mejor Precio
+                            </a>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- FAQ -->
+                {% if product.faqs %}
+                <section class="content-section faq">
+                    <h2>Preguntas Frecuentes</h2>
+                    <div class="faq-list">
+                        {% for faq in product.faqs %}
+                        <details class="faq-item">
+                            <summary>{{ faq.question }}</summary>
+                            <p>{{ faq.answer }}</p>
+                        </details>
+                        {% endfor %}
+                    </div>
+                </section>
+                {% endif %}
+                
+                <!-- Methodology -->
+                <section class="content-section methodology">
+                    <h2>Cómo Hemos Analizado Este Producto</h2>
+                    <div class="methodology-grid">
+                        <div class="method-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                            <h4>Horas de Investigación</h4>
+                            <p>{{ product.research_hours }}+ horas analizando especificaciones, reviews y tests</p>
+                        </div>
+                        <div class="method-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                            </svg>
+                            <h4>Opiniones Reales</h4>
+                            <p>{{ product.reviews_analyzed }}+ reseñas de usuarios verificados analizadas</p>
+                        </div>
+                        <div class="method-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                                <path d="M8 21h8M12 17v4"/>
+                            </svg>
+                            <h4>Comparativa Directa</h4>
+                            <p>{{ product.competitors_compared }}+ modelos comparados cara a cara</p>
+                        </div>
+                        <div class="method-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                            <h4>Independencia Total</h4>
+                            <p>No recibimos pagos de marcas por posicionamiento</p>
+                        </div>
+                    </div>
+                </section>
+            </article>
+            
+            <!-- Sidebar -->
+            <aside class="product-sidebar" aria-label="Información adicional">
+                <!-- Price History -->
+                <div class="sidebar-widget price-history">
+                    <h3>Historial de Precios</h3>
+                    <div class="price-chart" aria-label="Gráfico de precios últimos 90 días">
+                        <svg viewBox="0 0 300 150" class="price-chart-svg">
+                            <defs>
+                                <linearGradient id="priceGradient" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="var(--color-primary)" stop-opacity="0.3"/>
+                                    <stop offset="100%" stop-color="var(--color-primary)" stop-opacity="0"/>
+                                </linearGradient>
+                            </defs>
+                            <path class="price-area" fill="url(#priceGradient)" d="M10,140 L30,120 L50,130 L70,110 L90,115 L110,100 L130,105 L150,95 L170,90 L190,92 L210,88 L230,85 L250,87 L270,83 L290,80 L290,150 L10,150 Z"/>
+                            <path class="price-line" stroke="var(--color-primary)" stroke-width="2" fill="none" d="M10,140 L30,120 L50,130 L70,110 L90,115 L110,100 L130,105 L150,95 L170,90 L190,92 L210,88 L230,85 L250,87 L270,83 L290,80"/>
+                            <circle class="price-point" cx="290" cy="80" r="4" fill="var(--color-primary)"/>
+                        </svg>
+                    </div>
+                    <div class="price-stats">
+                        <div class="price-stat">
+                            <span class="price-stat-label">Precio Actual</span>
+                            <span class="price-stat-value">{{ product.price }}</span>
+                        </div>
+                        <div class="price-stat">
+                            <span class="price-stat-label">Precio Mínimo</span>
+                            <span class="price-stat-value">{{ product.price_min }}</span>
+                        </div>
+                        <div class="price-stat">
+                            <span class="price-stat-label">Precio Máximo</span>
+                            <span class="price-stat-value">{{ product.price_max }}</span>
+                        </div>
+                    </div>
+                    <p class="price-note">Última actualización: {{ product.price_updated }}</p>
+                    <a href="{{ product.price_history_url }}" class="widget-link" target="_blank" rel="noopener">Ver historial completo →</a>
+                </div>
+                
+                <!-- Where to Buy -->
+                <div class="sidebar-widget where-to-buy">
+                    <h3>Dónde Comprar</h3>
+                    <ul class="store-list">
+                        {% for store in product.stores %}
+                        <li class="store-item">
+                            <a href="{{ store.url }}" class="store-link" target="_blank" rel="nofollow sponsored noopener noreferrer">
+                                <span class="store-name">{{ store.name }}</span>
+                                <span class="store-price">{{ store.price }}</span>
+                            </a>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                
+                <!-- Related Products -->
+                <div class="sidebar-widget related-products">
+                    <h3>Productos Relacionados</h3>
+                    <ul class="related-list">
+                        {% for related in product.related %}
+                        <li class="related-item">
+                            <a href="{{ related.url }}" class="related-link">
+                                <span class="related-title">{{ related.title }}</span>
+                                <span class="related-rating">{{ related.rating }}/5</span>
+                            </a>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                
+                <!-- Affiliate Disclosure -->
+                <div class="sidebar-widget disclosure">
+                    <details>
+                        <summary>Divulgación de Afiliados</summary>
+                        <p>Los enlaces marcados con <span class="affiliate-tag">🔗</span> son enlaces de afiliado. Si compras a través de ellos, podemos ganar una comisión sin coste adicional para ti. Esto nos ayuda a mantener el sitio y crear más contenido gratuito. <a href="/afiliados">Leer más</a>.</p>
+                    </details>
+                </div>
+            </aside>
+        </div>
+    </div>
+</main>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Sticky quick nav
+    document.addEventListener('DOMContentLoaded', function() {
+        const quickNav = document.querySelector('.quick-nav');
+        if (quickNav) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) {
+                        quickNav.classList.add('sticky');
+                    } else {
+                        quickNav.classList.remove('sticky');
+                    }
+                });
+            }, { threshold: 0 });
+            
+            const header = document.querySelector('.product-header');
+            if (header) observer.observe(header);
+        }
+        
+        // Smooth scroll for quick nav
+        document.querySelectorAll('.quick-nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    });
+</script>
+{% endblock %}

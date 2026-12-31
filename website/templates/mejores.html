@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block content %}
+<nav class="breadcrumb" aria-label="Ruta de navegación">
+    <div class="container">
+        <ol class="breadcrumb-list">
+            <li><a href="/">Inicio</a></li>
+            <li aria-current="page">Los Mejores de {{ current_year }}</li>
+        </ol>
+    </div>
+</nav>
+
+<section class="top-products" aria-labelledby="best-title">
+    <div class="container">
+        <header class="section-header">
+            <h1 id="best-title" class="section-title">Los Mejores de {{ current_year }}</h1>
+            <p class="section-subtitle">Un único ganador por categoría, elegido tras analizar cientos de modelos</p>
+        </header>
+        <div class="products-grid">
+            {% for product in top_products %}
+            <article class="product-card">
+                <div class="product-badge">{{ product.badge }}</div>
+                <div class="product-image" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <circle cx="8.5" cy="8.5" r="1.5"/>
+                        <path d="M21 15l-5-5L5 17"/>
+                    </svg>
+                </div>
+                <div class="product-content">
+                    <div class="product-meta">
+                        <span class="product-category">{{ product.category }}</span>
+                        <span class="product-rating" aria-label="Puntuación {{ product.rating }} de 5">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            {{ product.rating }}
+                        </span>
+                    </div>
+                    <h2 class="product-title">{{ product.title }}</h2>
+                    <p class="product-summary">{{ product.summary }}</p>
+                    <div class="top-pick-specs">
+                        {% for spec in product.key_specs %}
+                        <span class="spec-tag">{{ spec }}</span>
+                        {% endfor %}
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">{{ product.price }}</span>
+                        <a href="{{ product.review_url }}" class="btn btn-sm btn-primary">Ver Análisis</a>
+                    </div>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}
