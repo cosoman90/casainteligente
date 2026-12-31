@@ -1,0 +1,38 @@
+name: Daily Backup
+on:
+  schedule:
+    - cron: '0 3 * * *'  # 03:00 UTC cada día
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build site
+        run: python website/build.py
+
+      - name: Create tarball
+        run: tar -czf website-backup-$(date +%F).tar.gz website/
+
+      - name: Upload to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: backup-$(date +%F)
+          name: "Backup $(date +%F)"
+          files: website-backup-$(date +%F).tar.gz
+          prerelease: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Delete backups older than 30 days
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release list --limit 100 --json tagName,createdAt \
+            | jq -r --arg cutoff "$(date -u -d '30 days ago' -Iseconds)" '.[] | select(.createdAt < $cutoff) | .tagName' \
+            | xargs -r -n1 gh release delete --yes --cleanup-tag
