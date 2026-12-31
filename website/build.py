@@ -26,6 +26,8 @@ DATA_FILE = WEB_ROOT / "data" / "sample-products.json"
 LEGAL_DIR = WEB_ROOT.parent / "legal"
 DIST = WEB_ROOT / "dist"
 TODAY = date.today().isoformat()
+# Clave IndexNow (Bing/Yandex). Pública por diseño: se sirve en /<key>.txt
+INDEXNOW_KEY = "18e7b74bfa864a6285d568036d49b374"
 
 # Precios de referencia (cuando no están en la data). Editables.
 PRICE_HINT = {
@@ -514,6 +516,7 @@ def main():
         sm.append(f"  <url><loc>{site_url}{p}</loc><lastmod>{TODAY}</lastmod></url>")
     sm.append("</urlset>")
     (DIST / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
+    (DIST / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
 
     print(f"OK — {len(PAGES)} páginas generadas en {DIST}")
 
