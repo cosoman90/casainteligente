@@ -1,152 +1,210 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="{{ meta_description }}">
+  <head>
+    <meta name="google-site-verification" content="SEwym3y-SOEtcZ3qH8bttDuhGTLnf9lGgjRxlkD3dWc" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="{{ meta_description }}" />
     <title>{{ page_title }} | {{ site_name }}</title>
-    
+
     <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="{{ page_title }} | {{ site_name }}">
-    <meta property="og:description" content="{{ meta_description }}">
-    <meta property="og:image" content="{{ og_image }}">
-    <meta property="og:url" content="{{ canonical_url }}">
-    
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{ page_title }} | {{ site_name }}" />
+    <meta property="og:description" content="{{ meta_description }}" />
+    <meta property="og:image" content="{{ og_image }}" />
+    <meta property="og:url" content="{{ canonical_url }}" />
+
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{{ page_title }} | {{ site_name }}">
-    <meta name="twitter:description" content="{{ meta_description }}">
-    <meta name="twitter:image" content="{{ og_image }}">
-    
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{ page_title }} | {{ site_name }}" />
+    <meta name="twitter:description" content="{{ meta_description }}" />
+    <meta name="twitter:image" content="{{ og_image }}" />
+
     <!-- Canonical -->
-    <link rel="canonical" href="{{ canonical_url }}">
-    
+    <link rel="canonical" href="{{ canonical_url }}" />
+
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
-    {
+      {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "{{ site_name }}",
         "url": "{{ site_url }}",
         "potentialAction": {
-            "@type": "SearchAction",
-            "target": "{{ site_url }}/buscar?q={search_term_string}",
-            "query-input": "required name=search_term_string"
+          "@type": "SearchAction",
+          "target": "{{ site_url }}/buscar?q={search_term_string}",
+          "query-input": "required name=search_term_string"
         }
-    }
+      }
     </script>
-    
+
     <!-- Styles -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/style.css">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/style.css" />
+
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
-    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
-</head>
-<body>
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  </head>
+  <body>
     <!-- Skip to main content for accessibility -->
     <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
-    
+
     <!-- Header -->
     <header class="header" role="banner">
-        <div class="container">
-            <div class="header-inner">
-                <!-- Logo -->
-                <a href="/" class="logo" aria-label="{{ site_name }} - Inicio">
-                    <svg class="logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                        <rect width="32" height="32" rx="8" fill="currentColor"/>
-                        <path d="M8 16L14 22L24 10" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                    <span class="logo-text">{{ site_name }}</span>
-                </a>
-                
-                <!-- Navigation -->
-                <nav class="nav" role="navigation" aria-label="Navegación principal">
-                    <ul class="nav-list">
-                        <li><a href="/" class="nav-link {% if current_page == 'home' %}active{% endif %}">Inicio</a></li>
-                        <li><a href="/categorias" class="nav-link {% if current_page == 'categories' %}active{% endif %}">Categorías</a></li>
-                        <li><a href="/mejores" class="nav-link {% if current_page == 'best' %}active{% endif %}">Los Mejores</a></li>
-                        <li><a href="/guias" class="nav-link {% if current_page == 'guides' %}active{% endif %}">Guías</a></li>
-                        <li><a href="/contacto" class="nav-link {% if current_page == 'contact' %}active{% endif %}">Contacto</a></li>
-                    </ul>
-                </nav>
-                
-                <!-- Mobile menu toggle -->
-                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
-                    <span class="hamburger"></span>
-                </button>
-            </div>
+      <div class="container">
+        <div class="header-inner">
+          <!-- Logo -->
+          <a href="/" class="logo" aria-label="{{ site_name }} - Inicio">
+            <svg class="logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="8" fill="currentColor" />
+              <path
+                d="M8 16L14 22L24 10"
+                stroke="white"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span class="logo-text">{{ site_name }}</span>
+          </a>
+
+          <!-- Navigation -->
+          <nav class="nav" role="navigation" aria-label="Navegación principal">
+            <ul class="nav-list">
+              <li>
+                <a href="/" class="nav-link {% if current_page == 'home' %}active{% endif %}"
+                  >Inicio</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/categorias"
+                  class="nav-link {% if current_page == 'categories' %}active{% endif %}"
+                  >Categorías</a
+                >
+              </li>
+              <li>
+                <a href="/mejores" class="nav-link {% if current_page == 'best' %}active{% endif %}"
+                  >Los Mejores</a
+                >
+              </li>
+              <li>
+                <a href="/guias" class="nav-link {% if current_page == 'guides' %}active{% endif %}"
+                  >Guías</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/contacto"
+                  class="nav-link {% if current_page == 'contact' %}active{% endif %}"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Mobile menu toggle -->
+          <button
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+            aria-label="Abrir menú"
+          >
+            <span class="hamburger"></span>
+          </button>
         </div>
+      </div>
     </header>
-    
+
     <!-- Main Content -->
-    <main id="main-content" role="main">
-        {% block content %}{% endblock %}
-    </main>
-    
+    <main id="main-content" role="main">{% block content %}{% endblock %}</main>
+
     <!-- Footer -->
     <footer class="footer" role="contentinfo">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="/" class="footer-logo" aria-label="{{ site_name }} - Inicio">
-                        <svg class="logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                            <rect width="32" height="32" rx="8" fill="currentColor"/>
-                            <path d="M8 16L14 22L24 10" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span class="logo-text">{{ site_name }}</span>
-                    </a>
-                    <p class="footer-tagline">{{ site_tagline }}</p>
-                </div>
-                
-                <nav class="footer-nav" aria-label="Enlaces legales">
-                    <h4 class="footer-heading">Legal</h4>
-                    <ul>
-                        <li><a href="/aviso-legal">Aviso Legal</a></li>
-                        <li><a href="/politica-privacidad">Política de Privacidad</a></li>
-                        <li><a href="/politica-cookies">Política de Cookies</a></li>
-                        <li><a href="/afiliados">Divulgación de Afiliados</a></li>
-                    </ul>
-                </nav>
-                
-                <nav class="footer-nav" aria-label="Navegación del sitio">
-                    <h4 class="footer-heading">Navegación</h4>
-                    <ul>
-                        <li><a href="/">Inicio</a></li>
-                        <li><a href="/categorias">Categorías</a></li>
-                        <li><a href="/mejores">Los Mejores</a></li>
-                        <li><a href="/guias">Guías</a></li>
-                    </ul>
-                </nav>
-                
-                <div class="footer-newsletter">
-                    <h4 class="footer-heading">Newsletter</h4>
-                    <p>Recibe las mejores ofertas y guías en tu email.</p>
-                    <form class="newsletter-form" action="/gracias" method="POST" data-netlify="true" name="newsletter" aria-label="Suscripción newsletter">
-                        <input type="hidden" name="form-name" value="newsletter">
-                        <input type="email" name="email" placeholder="tu@email.com" required aria-label="Email">
-                        <button type="submit" class="btn btn-primary">Suscribirse</button>
-                    </form>
-                    <p class="newsletter-note">Sin spam. Cancela cuando quieras.</p>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p class="copyright">&copy; {{ current_year }} {{ site_name }}. Todos los derechos reservados.</p>
-                <p class="disclaimer">
-                    {{ site_name }} participa en programas de afiliación. 
-                    <a href="/afiliados">Más información</a>.
-                </p>
-            </div>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="/" class="footer-logo" aria-label="{{ site_name }} - Inicio">
+              <svg class="logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="currentColor" />
+                <path
+                  d="M8 16L14 22L24 10"
+                  stroke="white"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span class="logo-text">{{ site_name }}</span>
+            </a>
+            <p class="footer-tagline">{{ site_tagline }}</p>
+          </div>
+
+          <nav class="footer-nav" aria-label="Enlaces legales">
+            <h4 class="footer-heading">Legal</h4>
+            <ul>
+              <li><a href="/aviso-legal">Aviso Legal</a></li>
+              <li><a href="/politica-privacidad">Política de Privacidad</a></li>
+              <li><a href="/politica-cookies">Política de Cookies</a></li>
+              <li><a href="/afiliados">Divulgación de Afiliados</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer-nav" aria-label="Navegación del sitio">
+            <h4 class="footer-heading">Navegación</h4>
+            <ul>
+              <li><a href="/">Inicio</a></li>
+              <li><a href="/categorias">Categorías</a></li>
+              <li><a href="/mejores">Los Mejores</a></li>
+              <li><a href="/guias">Guías</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-newsletter">
+            <h4 class="footer-heading">Newsletter</h4>
+            <p>Recibe las mejores ofertas y guías en tu email.</p>
+            <form
+              class="newsletter-form"
+              action="/gracias"
+              method="POST"
+              data-netlify="true"
+              name="newsletter"
+              aria-label="Suscripción newsletter"
+            >
+              <input type="hidden" name="form-name" value="newsletter" />
+              <input
+                type="email"
+                name="email"
+                placeholder="tu@email.com"
+                required
+                aria-label="Email"
+              />
+              <button type="submit" class="btn btn-primary">Suscribirse</button>
+            </form>
+            <p class="newsletter-note">Sin spam. Cancela cuando quieras.</p>
+          </div>
         </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">
+            &copy; {{ current_year }} {{ site_name }}. Todos los derechos reservados.
+          </p>
+          <p class="disclaimer">
+            {{ site_name }} participa en programas de afiliación.
+            <a href="/afiliados">Más información</a>.
+          </p>
+        </div>
+      </div>
     </footer>
-    
+
     <!-- Scripts -->
     <script src="/assets/js/main.js" defer></script>
     {% block scripts %}{% endblock %}
-</body>
+  </body>
 </html>
