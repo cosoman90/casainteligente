@@ -13,7 +13,7 @@
       "twitter": "https://x.com/casainteligente"
     },
     "affiliate_disclosure": "Participamos en el Programa de Afiliados de Amazon EU. Los enlaces marcados con 🔗 son enlaces de afiliado.",
-    "current_year": 2024
+    "current_year": 2026
   },
   "categories": [
     {
@@ -107,11 +107,11 @@
       ],
       "guides": [
         {
-          "title": "Cómo elegir aspiradora robot en 2024: Guía completa",
+          "title": "Cómo elegir aspiradora robot en 2026: Guía completa",
           "type": "Guía Compra",
           "excerpt": "Claves: navegación (LiDAR vs cámara vs giroscopio), potencia real, base autovaciado sí/no, app, mantenimiento. Incluye checklist descargable.",
-          "date": "2024-01-15",
-          "formatted_date": "15 ene 2024",
+          "date": "2026-01-15",
+          "formatted_date": "15 ene 2026",
           "read_time": 12,
           "url": "/guias/como-elegir-aspiradora-robot"
         },
@@ -119,8 +119,8 @@
           "title": "Aspiradora robot con mascotas: Qué buscar y 3 modelos que SÍ funcionan",
           "type": "Guía Especializada",
           "excerpt": "Cepillo anti-enredo, potencia mínima, depósito grande, base autovaciado. Test real con 2 perros + 1 gato.",
-          "date": "2024-02-10",
-          "formatted_date": "10 feb 2024",
+          "date": "2026-02-10",
+          "formatted_date": "10 feb 2026",
           "read_time": 8,
           "url": "/guias/aspiradora-robot-mascotas"
         },
@@ -128,8 +128,8 @@
           "title": "Mantenimiento aspiradora robot: 5 pasos para que dure 5+ años",
           "type": "Mantenimiento",
           "excerpt": "Cepillos, filtros, sensores, batería, base. Calendario mensual + señales de alarma. Ahorra 200€/año en recambios.",
-          "date": "2024-03-05",
-          "formatted_date": "5 mar 2024",
+          "date": "2026-03-05",
+          "formatted_date": "5 mar 2026",
           "read_time": 6,
           "url": "/guias/mantenimiento-aspiradora-robot"
         }
@@ -261,8 +261,8 @@
           "title": "Qué airfryer comprar: Capacidad, potencia y formato según tu casa",
           "type": "Guía Compra",
           "excerpt": "1-2 pers → 3-4L cesta | 3-4 pers → 5-6L cesta o doble | 5+ pers → doble cesta 9L+ u horno 10L+. Potencia: >1700W cesta, >2000W horno.",
-          "date": "2024-01-20",
-          "formatted_date": "20 ene 2024",
+          "date": "2026-01-20",
+          "formatted_date": "20 ene 2026",
           "read_time": 10,
           "url": "/guias/que-airfryer-comprar"
         },
@@ -270,8 +270,8 @@
           "title": "5 trucos airfryer que cambian TODO: Papel pergamino, precalentado, agitado...",
           "type": "Trucos",
           "excerpt": "Papel perforado casero (3€ vs 15€), precalentar 3 min = crujiente real, agitar a mitad = dorado uniforme, no llenar >80%, limpieza instantánea.",
-          "date": "2024-02-15",
-          "formatted_date": "15 feb 2024",
+          "date": "2026-02-15",
+          "formatted_date": "15 feb 2026",
           "read_time": 7,
           "url": "/guias/trucos-airfryer-imprescindibles"
         }
@@ -402,8 +402,8 @@
           "title": "Cafetera superautomática vs cápsulas: Matemáticas reales del ahorro",
           "type": "Análisis Coste",
           "excerpt": "Cápsulas: 0.35-0.45€/uds = 300-400€/año (2 cafés/día). Grano superauto: 0.10-0.15€/uds = 70-110€/año. ROI máquina 500€: 18-24 meses. Sin residuos plástico.",
-          "date": "2024-01-25",
-          "formatted_date": "25 ene 2024",
+          "date": "2026-01-25",
+          "formatted_date": "25 ene 2026",
           "read_time": 8,
           "url": "/guias/superautomatica-vs-capsulas-ahorro"
         },
@@ -411,8 +411,8 @@
           "title": "Espuma de leche perfecta: Termómetro 5€ + técnica (no hace falta máquina cara)",
           "type": "Técnica",
           "excerpt": "Secreto: leche entera FRÍA de nevera + termómetro sonda (65°C max) + vaporizador/lanzadera. Microespuma sedosa = proteínas intactas. Quemada (>70°C) = sabor a quemado.",
-          "date": "2024-02-20",
-          "formatted_date": "20 feb 2024",
+          "date": "2026-02-20",
+          "formatted_date": "20 feb 2026",
           "read_time": 6,
           "url": "/guias/espuma-leche-perfecta-truco"
         }
@@ -539,17 +539,17 @@
           "title": "Domótica por menos de 200€: Kit inicio que SÍ ahorra dinero",
           "type": "Guía Presupuesto",
           "excerpt": "Termostato tado (180€) + 2 sensores fugas (40€) + 1 enchufe monitor (12€) = 232€. Ahorro año 1: gas -25% (150-300€) + electricidad -10% (50€) + prevención fuga (incalculable). ROI < 1 año.",
-          "date": "2024-02-01",
-          "formatted_date": "1 feb 2024",
+          "date": "2026-02-01",
+          "formatted_date": "1 feb 2026",
           "read_time": 10,
           "url": "/guias/domotica-presupuesto-200euros"
         },
         {
-          "title": "Matter vs Zigbee vs WiFi vs Thread: Qué protocolo elegir en 2024",
+          "title": "Matter vs Zigbee vs WiFi vs Thread: Qué protocolo elegir en 2026",
           "type": "Guía Técnica",
           "excerpt": "Matter = futuro estándar (Apple/Google/Amazon/Samsung). Zigbee = estable, necesita hub. WiFi = fácil, satura red. Thread = Matter sobre malla. Recomendación: Matter/Thread si empiezas HOY, Zigbee si ya tienes hub.",
-          "date": "2024-03-10",
-          "formatted_date": "10 mar 2024",
+          "date": "2026-03-10",
+          "formatted_date": "10 mar 2026",
           "read_time": 12,
           "url": "/guias/protocolos-domotica-matter-zigbee-wifi"
         }
@@ -571,7 +571,7 @@
         },
         {
           "question": "¿Necesito hub (puente) para domótica?",
-          "answer": "WiFi/Bluetooth/Matter/Thread: NO (conectan directo router). Zigbee: SÍ (necesita hub: Home Assistant, Hubitat, Aqara Hub, SmartThings). Recomendación 2024: Empieza con Matter/Thread/WiFi, evita hubs extra."
+          "answer": "WiFi/Bluetooth/Matter/Thread: NO (conectan directo router). Zigbee: SÍ (necesita hub: Home Assistant, Hubitat, Aqara Hub, SmartThings). Recomendación 2026: Empieza con Matter/Thread/WiFi, evita hubs extra."
         },
         {
           "question": "¿Realmente ahorra un termostato inteligente?",
@@ -586,11 +586,11 @@
       "review_url": "/mejor-aspiradora-robot/roborock-s8-pro-ultra",
       "category": "Aspiradoras Robot",
       "category_slug": "aspiradoras-robot",
-      "title": "Roborock S8 Pro Ultra: Análisis Completo (2024)",
+      "title": "Roborock S8 Pro Ultra: Análisis Completo (2026)",
       "summary": "El robot más avanzado del mercado: navega con LiDAR + cámara RGB, se vacía, lava y seca la mopa solo, 6000Pa, app completa. ¿Justifica sus 1200€? Solo si valoras tu tiempo por encima de todo.",
       "rating": 4.9,
       "review_count": 1247,
-      "last_updated": "Enero 2024",
+      "last_updated": "Enero 2026",
       "pros": [
         "Navegación LiDAR + cámara RGB con IA: la mejor evitación de obstáculos del mercado",
         "Base todo-en-uno: vacía, lava y seca la mopa, y rellena el depósito automáticamente",
@@ -607,7 +607,7 @@
       "price": "1.199€",
       "price_min": "999€",
       "price_max": "1.299€",
-      "price_updated": "Enero 2024",
+      "price_updated": "Enero 2026",
       "price_history_url": "https://keepa.com/#!/product/123456789",
       "store": "Amazon.es",
       "affiliate_url": "https://amzn.to/ejemplo-roborock-s8-pro-ultra",
@@ -669,7 +669,7 @@
         {
           "title": "Potencia Succión: 6000 Pa Real",
           "score": 9,
-          "description": "6000 Pa en modo Max+ (el más alto mercado 2024). En modo Equilibrado (recomendado diario): ~3500 Pa, silencioso, 180 min autonomía. En alfombras sube a Max+ automático (sensor ultrasónico). Recoge todo: polvo fino, pelo, migas, arena gato, tornillos pequeños.",
+          "description": "6000 Pa en modo Max+ (el más alto mercado 2026). En modo Equilibrado (recomendado diario): ~3500 Pa, silencioso, 180 min autonomía. En alfombras sube a Max+ automático (sensor ultrasónico). Recoge todo: polvo fino, pelo, migas, arena gato, tornillos pequeños.",
           "details": [
             "4 modos: Silencioso (1500 Pa), Estándar (2500 Pa), Fuerte (4000 Pa), Max+ (6000 Pa)",
             "Detección alfombra: sube potencia + levanta mopa 5mm",
@@ -717,7 +717,7 @@
       ],
       "verdict_badge": "⭐ COMPRA MAESTRA",
       "verdict_title": "El fin de la limpieza manual. Punto.",
-      "verdict_text": "El Roborock S8 Pro Ultra cumple la promesa definitiva: **casa limpia sin que tú hagas nada**. No es barato, pero es el único que integra TODO (navegación IA + potencia real + base 100% autónoma) sin concesiones. Si puedes permitírtelo y odias la limpieza de mantenimiento, es la mejor inversión para tu hogar en 2024. Para el 90% de gente: el Xiaomi X20+ (600€) da el 90% de la experiencia por la mitad de precio.",
+      "verdict_text": "El Roborock S8 Pro Ultra cumple la promesa definitiva: **casa limpia sin que tú hagas nada**. No es barato, pero es el único que integra TODO (navegación IA + potencia real + base 100% autónoma) sin concesiones. Si puedes permitírtelo y odias la limpieza de mantenimiento, es la mejor inversión para tu hogar en 2026. Para el 90% de gente: el Xiaomi X20+ (600€) da el 90% de la experiencia por la mitad de precio.",
       "faqs": [
         {
           "question": "¿Realmente no tocas la mopa durante meses?",

@@ -155,7 +155,7 @@
 
 ---
 
-### Vídeo 10: "Airfryer 2024: La MÁS VENDIDA vs La MÁS BARATA"
+### Vídeo 10: "Airfryer 2026: La MÁS VENDIDA vs La MÁS BARATA"
 **Gancho visual**: Unboxing rápido dos cajas
 **Guión**:
 ```
@@ -290,7 +290,7 @@
 [3-8s]   Test: Café derramado, barro, huellas perros
 [8-15s]  Resultado: Limpio Y seco en 1 pasada (tecnología Y)
 [15-22s] Diferencia clave: Depósito agua LIMPIA vs SUCIA separado
-[22-30s] 💧 Top 3 fregasuelos 2024 + ofertas en bio
+[22-30s] 💧 Top 3 fregasuelos 2026 + ofertas en bio
 ```
 **Texto en pantalla**: "Aspira + Friega" / "Agua limpia/sucia separada" / "Top 3 en bio"
 **CTA**: "¿Solo aspiras? 💧"

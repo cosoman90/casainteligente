@@ -273,7 +273,7 @@ Lo que más valoro: [Beneficio emocional: tiempo, tranquilidad, salud]
 | Jue | Pregunta: ¿Robot SÍ/NO en 70m²? | - | Threads |
 | Vie | Oferta: Robot gama media 180€ | Value pick | Vídeo |
 | Sáb | Día limpieza: Robot + Fregasuelos | Combo | Reels |
-| Dom | Newsletter: "Guía compra robot 2024" | - | Email |
+| Dom | Newsletter: "Guía compra robot 2026" | - | Email |
 
 ### SEMANA 3: Enfoque CAFÉ / DESAYUNO
 | Día | Contenido | Producto Estrella | Formato |

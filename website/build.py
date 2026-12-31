@@ -26,6 +26,21 @@ DATA_FILE = WEB_ROOT / "data" / "sample-products.json"
 LEGAL_DIR = WEB_ROOT.parent / "legal"
 DIST = WEB_ROOT / "dist"
 TODAY = date.today().isoformat()
+ES_MONTHS = [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre",
+]
+ES_TODAY = f"{ES_MONTHS[date.today().month - 1]} {date.today().year}"
 # Clave IndexNow (Bing/Yandex). Pública por diseño: se sirve en /<key>.txt
 INDEXNOW_KEY = "18e7b74bfa864a6285d568036d49b374"
 
@@ -312,7 +327,7 @@ def main():
     for cat in CATEGORIES:
         ctx = base_ctx(
             f"Mejores {cat['name']} — Análisis y Guías",
-            f"Los mejores {cat['name'].lower()} de {SITE.get('current_year', 2024)}: análisis honestos, comparativas y guías de compra. {cat['analyzed_count']}+ modelos analizados.",
+            f"Los mejores {cat['name'].lower()} de {SITE.get('current_year', 2026)}: análisis honestos, comparativas y guías de compra. {cat['analyzed_count']}+ modelos analizados.",
             f"/categorias/{cat['slug']}/",
             current_page="categories",
         )
@@ -411,8 +426,8 @@ def main():
 
     # Mejores (agregador)
     ctx = base_ctx(
-        "Los Mejores de 2024",
-        "Un ganador por categoría: las mejores aspiradoras robot, freidoras, cafeteras y dispositivos de domótica.",
+        f"Los Mejores de {SITE.get('current_year', 2026)}",
+        f"Un ganador por categoría: las mejores aspiradoras robot, freidoras, cafeteras y dispositivos de domótica en {SITE.get('current_year', 2026)}.",
         "/mejores/",
         current_page="best",
     )
@@ -478,7 +493,7 @@ def main():
             {
                 "legal_title": title or fallback_title,
                 "legal_content": Markup(body),
-                "last_revision": "Diciembre 2024",
+                "last_revision": ES_TODAY.capitalize(),
             }
         )
         emit(url, render("legal.html", ctx))

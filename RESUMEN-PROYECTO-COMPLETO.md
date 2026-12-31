@@ -282,4 +282,4 @@ mkdir mi-negocio-auto && cd mi-negocio-auto
 **¡ÉXITO!** 🚀
 
 *Documento generado como entrega completa del proyecto "Negocio Online Automatizado Desde Cero".*
-*Fecha: Enero 2024 | Versión: 1.0 | Para uso personal del solicitante.*
+*Fecha: Enero 2026 | Versión: 1.0 | Para uso personal del solicitante.*

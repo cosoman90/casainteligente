@@ -105,7 +105,7 @@
 - [ ] **Publicar Review #2** + **Programar Vídeo #1** (TikTok 19h, Reels 20h, Shorts 18h)
 
 #### Día 10 (Miércoles) - Guía Compra #1 + Vídeo #2 (4h)
-- [ ] **Escribir Guía #1**: "Cómo elegir [categoría] en 2024" (plantilla guía: intro, criterios, top 3, FAQ, checklist)
+- [ ] **Escribir Guía #1**: "Cómo elegir [categoría] en 2026" (plantilla guía: intro, criterios, top 3, FAQ, checklist)
 - [ ] **Editar + Programar Vídeo #2** (grabado martes)
 - [ ] **Publicar Guía #1** → Compartir en Threads/X + Stories IG
 - [ ] **Newsletter #1**: Usar Automatización 7 → Revisar → Enviar (Brevo/MailerLite)
@@ -187,12 +187,12 @@
 ### Objetivo: Validar modelo (1-3 ventas) + Sistema sostenible
 
 #### Día 22 (Lunes) - Review Nicho Largo #1 (3h)
-- [ ] **Review específica**: Modelo concreto muy buscado (long-tail: "aspiradora robot pelo perro 2024")
+- [ ] **Review específica**: Modelo concreto muy buscado (long-tail: "aspiradora robot pelo perro 2026")
 - [ ] **Optimizar para conversión**: Tabla comparativa prominente, CTA arriba+abajo, veredicto claro
 - [ ] **Publicar + Compartir en comunidades relevantes** (foros mascotas, grupos FB, Reddit)
 
 #### Día 23 (Martes) - Mega-Guía Pilar (4h)
-- [ ] **Guía definitiva 3000+ palabras**: "Todo sobre [categoría principal]: Guía 2024 completa"
+- [ ] **Guía definitiva 3000+ palabras**: "Todo sobre [categoría principal]: Guía 2026 completa"
 - [ ] **Estructura**: Índice navegable, 5+ secciones, comparativas embebidas, FAQ 10+, checklist descargable (PDF Canva)
 - [ ] **Lead magnet**: Checklist PDF a cambio de email (formulario Brevo embebido) → Automatización bienvenida
 - [ ] **Publicar + Promocionar fuerte**: Newsletter dedicada, 3 hilos Threads, 5 Stories, 1 vídeo resumen

@@ -433,7 +433,7 @@ jobs:
 
 **Humano + IA**:
 1. Abre review antigua
-2. Prompt a IA: "Actualiza esta review 2024. Producto: [datos actuales]. Mantén estructura. Marca cambios con [ACTUALIZADO 2024]."
+2. Prompt a IA: "Actualiza esta review 2026. Producto: [datos actuales]. Mantén estructura. Marca cambios con [ACTUALIZADO 2026]."
 3. Revisa, ajusta, publica
 4. Marca "Actualizada" en Sheets
 
