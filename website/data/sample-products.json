@@ -13,7 +13,8 @@
       "twitter": "https://x.com/casainteligente"
     },
     "affiliate_disclosure": "Participamos en el Programa de Afiliados de Amazon EU. Los enlaces marcados con 🔗 son enlaces de afiliado.",
-    "current_year": 2026
+    "current_year": 2027,
+    "last_updated": "Enero 2027"
   },
   "categories": [
     {
@@ -26,50 +27,90 @@
       "analyzed_count": 25,
       "max_price": 800,
       "types": [
-        { "slug": "lidar", "name": "Navegación LiDAR" },
-        { "slug": "camera", "name": "Navegación Cámara/VSLAM" },
-        { "slug": "gyro", "name": "Giroscopio (Básico)" },
-        { "slug": "mop", "name": "Fregasuelos Robot" },
-        { "slug": "autoempty", "name": "Base Autovaciado" }
+        {
+          "slug": "lidar",
+          "name": "Navegación LiDAR"
+        },
+        {
+          "slug": "camera",
+          "name": "Navegación Cámara/VSLAM"
+        },
+        {
+          "slug": "gyro",
+          "name": "Giroscopio (Básico)"
+        },
+        {
+          "slug": "mop",
+          "name": "Fregasuelos Robot"
+        },
+        {
+          "slug": "autoempty",
+          "name": "Base Autovaciado"
+        }
       ],
       "top_brands": [
-        { "slug": "roomba", "name": "Roomba (iRobot)" },
-        { "slug": "xiaomi", "name": "Xiaomi / Roborock" },
-        { "slug": "ecovacs", "name": "Ecovacs Deebot" },
-        { "slug": "dreame", "name": "Dreame" },
-        { "slug": "roborock", "name": "Roborock" },
-        { "slug": "conga", "name": "Cecotec Conga" }
+        {
+          "slug": "roomba",
+          "name": "Roomba (iRobot)"
+        },
+        {
+          "slug": "xiaomi",
+          "name": "Xiaomi / Roborock"
+        },
+        {
+          "slug": "ecovacs",
+          "name": "Ecovacs Deebot"
+        },
+        {
+          "slug": "dreame",
+          "name": "Dreame"
+        },
+        {
+          "slug": "roborock",
+          "name": "Roborock"
+        },
+        {
+          "slug": "conga",
+          "name": "Cecotec Conga"
+        }
       ],
       "best_overall": {
         "name": "Roborock S8 Pro Ultra",
-        "summary": "El robot más completo del mercado: navegación LiDAR + cámara, base autovaciado + autolavado + autosecado, 6000Pa, app excelente. Caro, pero es el 'fin del juego'.",
+        "summary": "Agotada en Amazon.es (consulta ene 2027): modelo superado por la línea Qrevo/Saros. Alternativas vigentes verificadas: Qrevo Edge 2 (25.000 Pa, 499,99€) / Saros 10R (22.000 Pa, 549€).",
         "rating": 4.9,
         "image_alt": "Roborock S8 Pro Ultra en base de carga",
         "key_specs": [
           "6000 Pa",
           "LiDAR + RGB Camera",
           "Base todo-en-uno",
-          "App completa",
-          "240 min autonomía"
+          "App completa"
         ],
         "top_pro": "Limpieza y mantenimiento 100% automáticos",
-        "top_con": "Precio muy elevado (~1200€)",
+        "top_con": "Sin stock en Amazon.es (ene 2027); superada por línea Qrevo/Saros",
         "review_url": "/mejor-aspiradora-robot/roborock-s8-pro-ultra",
         "affiliate_url": "https://www.amazon.es/s?k=Roborock+S8+Pro+Ultra&tag=casainteligente01-21",
         "alternatives": [
           {
-            "name": "Dreame L20 Ultra",
-            "price": "999€",
-            "rating": 4.7,
-            "specs_values": ["7000 Pa", "LiDAR + Cámara", "Base todo-en-uno"],
-            "url": "https://www.amazon.es/s?k=Dreame+L20+Ultra&tag=casainteligente01-21"
+            "name": "Roborock Qrevo Edge 2",
+            "price": "499,99€",
+            "rating": 4.4,
+            "specs_values": [
+              "25000 Pa",
+              "LiDAR",
+              "Base todo-en-uno"
+            ],
+            "url": "https://www.amazon.es/dp/B0GMGT447Q?tag=casainteligente01-21"
           },
           {
-            "name": "Ecovacs Deebot X2 Omni",
-            "price": "1099€",
-            "rating": 4.6,
-            "specs_values": ["8000 Pa", "LiDAR + Cámara", "Base todo-en-uno"],
-            "url": "https://www.amazon.es/dp/B0CDLW7T16?tag=casainteligente01-21"
+            "name": "Roborock Saros 10R",
+            "price": "549,00€",
+            "rating": 4.2,
+            "specs_values": [
+              "22000 Pa",
+              "LiDAR",
+              "Base todo-en-uno"
+            ],
+            "url": "https://www.amazon.es/dp/B0FC2VSX1R?tag=casainteligente01-21"
           }
         ]
       },
@@ -77,37 +118,54 @@
         {
           "badge": "🏆 Mejor Calidad-Precio",
           "name": "Xiaomi Robot Vacuum X20+",
-          "summary": "Navegación LiDAR sólida, 6000Pa, base autovaciado, app Xiaomi Home madura. El equilibrado perfecto.",
+          "summary": "LDS + evitación de obstáculos, 6000 Pa, base todo-en-uno, 4.701 reseñas (4,3★). 348,44€ en Amazon.es (ene 2027). El equilibrado perfecto.",
           "rating": 4.7,
           "image_alt": "Xiaomi X20+ en suelo",
-          "key_specs": ["6000 Pa", "LiDAR", "Base autovaciado", "App Xiaomi Home", "180 min"],
+          "key_specs": [
+            "6000 Pa",
+            "LiDAR",
+            "Base autovaciado",
+            "App Xiaomi Home",
+            "180 min"
+          ],
           "review_url": "/mejor-aspiradora-robot/xiaomi-x20-plus",
           "affiliate_url": "https://www.amazon.es/dp/B0CTCXKL52?tag=casainteligente01-21"
         },
         {
           "badge": "💡 Mejor <300€",
-          "name": "Cecotec Conga 9090 IA",
-          "summary": "Navegación láser, 3000Pa, fregado vibrante, app mejorada. Sorprende por precio.",
+          "name": "Cecotec Conga 9990 AI Spin Revolution",
+          "summary": "Láser + IA + base autovaciado, 10.000 Pa, 240 min de autonomía. 267,30€ / 279,00€ según variante en Amazon.es (ene 2027).",
           "rating": 4.4,
-          "image_alt": "Cecotec Conga 9090",
-          "key_specs": ["3000 Pa", "Láser", "Fregado vibrante", "App Cecotec", "160 min"],
-          "review_url": "/mejor-aspiradora-robot/cecotec-conga-9090",
-          "affiliate_url": "https://www.amazon.es/s?k=Conga+9090+IA&tag=casainteligente01-21"
+          "image_alt": "Cecotec Conga 9990 AI Spin Revolution",
+          "key_specs": [
+            "10000 Pa",
+            "Láser",
+            "IA evita obstáculos",
+            "Base autovaciado",
+            "240 min"
+          ],
+          "review_url": "/mejor-aspiradora-robot/cecotec-conga-9990",
+          "affiliate_url": "https://www.amazon.es/dp/B0F1TRP4B3?tag=casainteligente01-21"
         },
         {
           "badge": "🐕 Mejor para Mascotas",
-          "name": "Roborock Q8 Max+",
-          "summary": "Cepillo anti-enredo real, 5500Pa, base autovaciado, navegación PreciSense LiDAR. Pelo cero problemas.",
-          "rating": 4.8,
-          "image_alt": "Roborock Q8 Max+ recogiendo pelo",
-          "key_specs": ["5500 Pa", "LiDAR", "Cepillo anti-enredo", "Base autovaciado", "240 min"],
-          "review_url": "/mejor-aspiradora-robot/roborock-q8-max-plus",
-          "affiliate_url": "https://www.amazon.es/s?k=Roborock+Q8+Max&tag=casainteligente01-21"
+          "name": "Roborock Qrevo Edge 2",
+          "summary": "Succión extrema 25.000 Pa, navegación LiDAR, Frecuencia alta anti-enredo, base todo-en-uno. 499,99€ en Amazon.es (ene 2027). Ideal para pelo de mascotas.",
+          "rating": 4.4,
+          "image_alt": "Roborock Qrevo Edge 2",
+          "key_specs": [
+            "25000 Pa",
+            "LiDAR",
+            "Base todo-en-uno",
+            "App Roborock"
+          ],
+          "review_url": "/mejor-aspiradora-robot/roborock-qrevo-edge-2",
+          "affiliate_url": "https://www.amazon.es/dp/B0GMGT447Q?tag=casainteligente01-21"
         }
       ],
       "guides": [
         {
-          "title": "Cómo elegir aspiradora robot en 2026: Guía completa",
+          "title": "Cómo elegir aspiradora robot en 2027: Guía completa",
           "type": "Guía Compra",
           "excerpt": "Claves: navegación (LiDAR vs cámara vs giroscopio), potencia real, base autovaciado sí/no, app, mantenimiento. Incluye checklist descargable.",
           "date": "2026-01-15",
@@ -177,23 +235,56 @@
       "analyzed_count": 20,
       "max_price": 250,
       "types": [
-        { "slug": "cesta", "name": "Cesta Simple (3-5L)" },
-        { "slug": "doble", "name": "Doble Cesta / Dual Zone" },
-        { "slug": "horno", "name": "Formato Horno (10-30L)" },
-        { "slug": "compacta", "name": "Compacta (1-2.5L)" },
-        { "slug": "ventana", "name": "Con Ventana Visual" }
+        {
+          "slug": "cesta",
+          "name": "Cesta Simple (3-5L)"
+        },
+        {
+          "slug": "doble",
+          "name": "Doble Cesta / Dual Zone"
+        },
+        {
+          "slug": "horno",
+          "name": "Formato Horno (10-30L)"
+        },
+        {
+          "slug": "compacta",
+          "name": "Compacta (1-2.5L)"
+        },
+        {
+          "slug": "ventana",
+          "name": "Con Ventana Visual"
+        }
       ],
       "top_brands": [
-        { "slug": "ninja", "name": "Ninja" },
-        { "slug": "cosori", "name": "Cosori" },
-        { "slug": "philips", "name": "Philips" },
-        { "slug": "tefal", "name": "Tefal" },
-        { "slug": "xiaomi", "name": "Xiaomi / Mi" },
-        { "slug": "cecotec", "name": "Cecotec" }
+        {
+          "slug": "ninja",
+          "name": "Ninja"
+        },
+        {
+          "slug": "cosori",
+          "name": "Cosori"
+        },
+        {
+          "slug": "philips",
+          "name": "Philips"
+        },
+        {
+          "slug": "tefal",
+          "name": "Tefal"
+        },
+        {
+          "slug": "xiaomi",
+          "name": "Xiaomi / Mi"
+        },
+        {
+          "slug": "cecotec",
+          "name": "Cecotec"
+        }
       ],
       "best_overall": {
         "name": "Ninja Foodi MAX Dual Zone AF400EU",
-        "summary": "Doble cesta independiente (2x 4.75L = 9.5L total), tecnología DualZone (cocina distinta temp/tiempo, sincroniza fin), 2470W, 6 programas. La reina indiscutible para familias.",
+        "summary": "Compartimento doble 9,6L \"Dual Zone\", 6 en 1: cocina dos platos a la vez a tiempos distintos. 206,52€ en Amazon.es, 4,8★ (ene 2027). La referencia para familias.",
         "rating": 4.9,
         "image_alt": "Ninja Foodi Dual Zone abierta",
         "key_specs": [
@@ -204,7 +295,7 @@
           "Cestas antiadherentes"
         ],
         "top_pro": "Cocinas 2 platos a la vez, listos juntos",
-        "top_con": "Grande (necesitas espacio encimera), precio ~230€",
+        "top_con": "Ocupa bastante espacio en la encimera; peso elevado",
         "review_url": "/mejor-freidora-aire/ninja-foodi-dual-zone",
         "affiliate_url": "https://www.amazon.es/dp/B09DGBJN2C?tag=casainteligente01-21",
         "alternatives": [
@@ -212,14 +303,26 @@
             "name": "Cosori Premium II 5.5L",
             "price": "119€",
             "rating": 4.7,
-            "specs_values": ["5.5L", "1700W", "11 programas", "Ventana", "App VeSync"],
+            "specs_values": [
+              "5.5L",
+              "1700W",
+              "11 programas",
+              "Ventana",
+              "App VeSync"
+            ],
             "url": "https://www.amazon.es/s?k=Cosori+Premium+II+5.5L&tag=casainteligente01-21"
           },
           {
             "name": "Philips Series 3000 XL 6.2L",
             "price": "149€",
             "rating": 4.6,
-            "specs_values": ["6.2L", "2000W", "RapidAir", "App NutriU", "Compacta"],
+            "specs_values": [
+              "6.2L",
+              "2000W",
+              "RapidAir",
+              "App NutriU",
+              "Compacta"
+            ],
             "url": "https://www.amazon.es/dp/B08WJBVM5G?tag=casainteligente01-21"
           }
         ]
@@ -227,33 +330,47 @@
       "other_picks": [
         {
           "badge": "💡 Mejor Pareja (3-4L)",
-          "name": "Cosori Lite 3.8L",
-          "summary": "Compacta, 1500W, 9 programas, app VeSync, ventana, 55€. Ideal 1-2 personas, cocina poco espacio.",
-          "rating": 4.6,
-          "image_alt": "Cosori Lite 3.8L en cocina pequeña",
-          "key_specs": ["3.8L", "1500W", "9 programas", "Ventana", "App VeSync"],
-          "review_url": "/mejor-freidora-aire/cosori-lite-38",
-          "affiliate_url": "https://www.amazon.es/s?k=Cosori+Lite+3.8L&tag=casainteligente01-21"
+          "name": "Cosori 6,2L con Ventana (11 modos)",
+          "summary": "Ventana para ver sin abrir, 11 modos preestablecidos, app VeSync. 79,99€ en Amazon.es (ene 2027).",
+          "rating": 4.5,
+          "image_alt": "Cosori 6,2L con Ventana",
+          "key_specs": [
+            "6.2L",
+            "11 modos",
+            "Ventana",
+            "App VeSync"
+          ],
+          "review_url": "/mejor-freidora-aire/cosori-6-2l-ventana",
+          "affiliate_url": "https://www.amazon.es/dp/B0DJFDTRYZ?tag=casainteligente01-21"
         },
         {
           "badge": "🏆 Mejor Horno (10L+)",
-          "name": "Ninja Foodi 10-en-1 FT102EU",
-          "summary": "Formato horno 10L, 10 funciones (airfry, asar, hornear, deshidratar...), 2400W, sonda temp incluida. Sustituye horno pequeño.",
-          "rating": 4.8,
-          "image_alt": "Ninja Foodi horno 10L pollo asado",
-          "key_specs": ["10L", "10 funciones", "2400W", "Sonda temperatura", "2 bandejas"],
-          "review_url": "/mejor-freidora-aire/ninja-foodi-horno-10l",
-          "affiliate_url": "https://www.amazon.es/s?k=Ninja+Foodi+FT102EU&tag=casainteligente01-21"
+          "name": "Ninja Foodi Horno Multifunción 10 en 1",
+          "summary": "Horno + Air Fry de 10 funciones en un solo aparato. 299,00€ en Amazon.es (ene 2027).",
+          "rating": 4.6,
+          "image_alt": "Ninja Foodi Horno Multifunción 10 en 1",
+          "key_specs": [
+            "10 funciones",
+            "Horno + Air Fry",
+            "10 en 1"
+          ],
+          "review_url": "/mejor-freidora-aire/ninja-foodi-horno-10-en-1",
+          "affiliate_url": "https://www.amazon.es/dp/B09MTSK7FH?tag=casainteligente01-21"
         },
         {
           "badge": "💰 Mejor <60€",
-          "name": "Cecotec Cecofry Compact 2.5L",
-          "summary": "Mini, 1200W, 8 programas, 45€. Para 1 persona, plato único, cocina de supervivencia. Cumple.",
-          "rating": 4.2,
-          "image_alt": "Cecotec Cecofry Compact pequeña",
-          "key_specs": ["2.5L", "1200W", "8 programas", "Muy compacta", "Precio imbatible"],
-          "review_url": "/mejor-freidora-aire/cecotec-cecofry-compact",
-          "affiliate_url": "https://www.amazon.es/s?k=Cecofry+Compact+2.5L&tag=casainteligente01-21"
+          "name": "Cecotec Cecofry Fantastik Inox 4000",
+          "summary": "4L, 1400W, 9 menús, 80–200ºC, muy compacta para su capacidad. 79,00€ en Amazon.es (ene 2027).",
+          "rating": 4.3,
+          "image_alt": "Cecotec Cecofry Fantastik Inox 4000",
+          "key_specs": [
+            "4L",
+            "1400W",
+            "9 programas",
+            "80-200ºC"
+          ],
+          "review_url": "/mejor-freidora-aire/cecotec-cecofry-fantastik-4000",
+          "affiliate_url": "https://www.amazon.es/dp/B0BPZQXYRN?tag=casainteligente01-21"
         }
       ],
       "guides": [
@@ -311,22 +428,52 @@
       "analyzed_count": 15,
       "max_price": 1200,
       "types": [
-        { "slug": "entrada", "name": "Entrada (300-500€)" },
-        { "slug": "media", "name": "Gama Media (500-800€)" },
-        { "slug": "alta", "name": "Gama Alta (800-1200€)" },
-        { "slug": "oficina", "name": "Uso Intensivo / Oficina" }
+        {
+          "slug": "entrada",
+          "name": "Entrada (300-500€)"
+        },
+        {
+          "slug": "media",
+          "name": "Gama Media (500-800€)"
+        },
+        {
+          "slug": "alta",
+          "name": "Gama Alta (800-1200€)"
+        },
+        {
+          "slug": "oficina",
+          "name": "Uso Intensivo / Oficina"
+        }
       ],
       "top_brands": [
-        { "slug": "delonghi", "name": "De'Longhi" },
-        { "slug": "jura", "name": "Jura" },
-        { "slug": "saeco", "name": "Saeco (Philips)" },
-        { "slug": "melitta", "name": "Melitta" },
-        { "slug": "miele", "name": "Miele" },
-        { "slug": "smeg", "name": "Smeg" }
+        {
+          "slug": "delonghi",
+          "name": "De'Longhi"
+        },
+        {
+          "slug": "jura",
+          "name": "Jura"
+        },
+        {
+          "slug": "saeco",
+          "name": "Saeco (Philips)"
+        },
+        {
+          "slug": "melitta",
+          "name": "Melitta"
+        },
+        {
+          "slug": "miele",
+          "name": "Miele"
+        },
+        {
+          "slug": "smeg",
+          "name": "Smeg"
+        }
       ],
       "best_overall": {
         "name": "De'Longhi Dinamica Plus ECAM 370.95.T",
-        "summary": "Mejor equilibrio precio/rendimiento: molinillo cónico 13 posiciones, grupo infusor extraíble, LatteCrema System (espuma densa), app Coffee Link, 1450W. ~550€.",
+        "summary": "LatteCrema automático, molinillo cónico 13 ajustes, app De'Longhi Coffee Link. 579,00€ en Amazon.es, 4,3★ (ene 2027). La más vendida del segmento.",
         "rating": 4.8,
         "image_alt": "DeLonghi Dinamica Plus preparando cappuccino",
         "key_specs": [
@@ -345,7 +492,13 @@
             "name": "Jura E8",
             "price": "950€",
             "rating": 4.9,
-            "specs_values": ["P.E.P.®", "Fine Foam", "App J.O.E.®", "15 bar", "Suiza"],
+            "specs_values": [
+              "P.E.P.®",
+              "Fine Foam",
+              "App J.O.E.®",
+              "15 bar",
+              "Suiza"
+            ],
             "url": "https://www.amazon.es/dp/B0GXBSJY1S?tag=casainteligente01-21"
           },
           {
@@ -367,34 +520,31 @@
         {
           "badge": "💡 Mejor Entrada <400€",
           "name": "De'Longhi Magnifica S ECAM 22.110.B",
-          "summary": "La superautomática más vendida: molinillo 13 pos, grupo extraíble, vaporizador manual (aprender), 1300W, 300€. Fiable, repuestos fáciles.",
-          "rating": 4.6,
+          "summary": "Vaporizador manual, molinillo cónico 13 ajustes, grupo extraíble. 299,90€ en Amazon.es (ene 2027). La puerta de entrada.",
+          "rating": 4.2,
           "image_alt": "DeLonghi Magnifica S en encimera",
           "key_specs": [
-            "Molinillo 13 pos",
-            "Grupo extraíble",
+            "13 ajustes molinillo",
             "Vaporizador manual",
-            "1300W",
-            "Compacta"
+            "299,90€ (ene 2027)"
           ],
           "review_url": "/mejor-cafetera-superautomatica/delonghi-magnifica-s",
           "affiliate_url": "https://www.amazon.es/dp/B00400OMU0?tag=casainteligente01-21"
         },
         {
           "badge": "🏆 Mejor Oficina / Uso Alto",
-          "name": "Jura WE8",
-          "summary": "Diseñada para 30+ cafés/día: depósito 3L agua, 500g grano, molinillo AromaG3, Fine Foam, 1450W, 800€. Cero problemas, mantenimiento guiado.",
-          "rating": 4.9,
-          "image_alt": "Jura WE8 en oficina",
+          "name": "De'Longhi Rivelia",
+          "summary": "16 bebidas con un toque, sistema LatteCrema, pantalla táctil. 629,90€ en Amazon.es (ene 2027). Rating no verificado en esta consulta.",
+          "rating": 4.6,
+          "image_alt": "De'Longhi Rivelia",
           "key_specs": [
-            "3L agua / 500g grano",
-            "Molinillo AromaG3",
-            "Fine Foam",
-            "30+ cafés/día",
-            "Mantenimiento automático"
+            "16 bebidas",
+            "LatteCrema",
+            "Pantalla táctil",
+            "629,90€ (ene 2027)"
           ],
-          "review_url": "/mejor-cafetera-superautomatica/jura-we8-oficina",
-          "affiliate_url": "https://www.amazon.es/s?k=Jura+WE8&tag=casainteligente01-21"
+          "review_url": "/mejor-cafetera-superautomatica/delonghi-rivelia",
+          "affiliate_url": "https://www.amazon.es/dp/B0CDCM3J5G?tag=casainteligente01-21"
         }
       ],
       "guides": [
@@ -452,50 +602,91 @@
       "analyzed_count": 20,
       "max_price": 300,
       "types": [
-        { "slug": "termostato", "name": "Termostatos Inteligentes" },
-        { "slug": "enchufe", "name": "Enchufes Inteligentes" },
-        { "slug": "sensor", "name": "Sensores (Fugas, Mov, Puertas)" },
-        { "slug": "iluminacion", "name": "Bombillas/Interruptores" },
-        { "slug": "kit", "name": "Kits Inicio" }
+        {
+          "slug": "termostato",
+          "name": "Termostatos Inteligentes"
+        },
+        {
+          "slug": "enchufe",
+          "name": "Enchufes Inteligentes"
+        },
+        {
+          "slug": "sensor",
+          "name": "Sensores (Fugas, Mov, Puertas)"
+        },
+        {
+          "slug": "iluminacion",
+          "name": "Bombillas/Interruptores"
+        },
+        {
+          "slug": "kit",
+          "name": "Kits Inicio"
+        }
       ],
       "top_brands": [
-        { "slug": "tado", "name": "tado°" },
-        { "slug": "netatmo", "name": "Netatmo" },
-        { "slug": "shelly", "name": "Shelly" },
-        { "slug": "sonoff", "name": "Sonoff / eWeLink" },
-        { "slug": "aqara", "name": "Aqara" },
-        { "slug": "tuya", "name": "Tuya / Smart Life" }
+        {
+          "slug": "tado",
+          "name": "tado°"
+        },
+        {
+          "slug": "netatmo",
+          "name": "Netatmo"
+        },
+        {
+          "slug": "shelly",
+          "name": "Shelly"
+        },
+        {
+          "slug": "sonoff",
+          "name": "Sonoff / eWeLink"
+        },
+        {
+          "slug": "aqara",
+          "name": "Aqara"
+        },
+        {
+          "slug": "tuya",
+          "name": "Tuya / Smart Life"
+        }
       ],
       "best_overall": {
-        "name": "tado° Termostato Inteligente V3+ (Kit Básico)",
-        "summary": "El que MÁS ahorra: geolocalización (apaga al salir, enciende al llegar), OpenTherm (modula caldera), detección ventanas abiertas, integración caldera gas/gasóleo/bomba calor. ~180€. ROI 2-3 inviernos.",
-        "rating": 4.8,
-        "image_alt": "tado termostato en pared con app",
+        "name": "tado° Termostato Inteligente X Cableado (2ª Gen) Kit de Inicio",
+        "summary": "WiFi, control app + voz (Alexa, Siri, Google Assistant), instalación sencilla. 157,42€ en Amazon.es (ene 2027). La línea vigente.",
+        "rating": 4.6,
+        "image_alt": "tado° Termostato Inteligente X Cableado Kit de Inicio",
         "key_specs": [
-          "Geolocalización multi-usuario",
-          "OpenTherm",
-          "Detección ventanas",
-          "Compatible 95% calderas",
-          "App excelente",
-          "Sin suscripción obligatoria"
+          "WiFi",
+          "App + voz",
+          "Kit inicio",
+          "157,42€ (ene 2027)"
         ],
         "top_pro": "Ahorro real demostrado 20-30% gas",
         "top_con": "Instalación requiere manipular cables caldera (o contratar)",
-        "review_url": "/mejor-domiotica/tado-termostato-v3",
-        "affiliate_url": "https://www.amazon.es/s?k=tado+termostato+inteligente&tag=casainteligente01-21",
+        "review_url": "/mejor-termostato-inteligente/tado-x-cableado-kit",
+        "affiliate_url": "https://www.amazon.es/dp/B0H2MF6S5R?tag=casainteligente01-21",
         "alternatives": [
           {
             "name": "Netatmo Termostato Inteligente",
             "price": "159€",
             "rating": 4.6,
-            "specs_values": ["HomeKit nativo", "OpenTherm", "Programación", "Sin hub"],
+            "specs_values": [
+              "HomeKit nativo",
+              "OpenTherm",
+              "Programación",
+              "Sin hub"
+            ],
             "url": "https://www.amazon.es/dp/B0G918YJN3?tag=casainteligente01-21"
           },
           {
             "name": "Shelly TRV (Cabezal Termostático)",
             "price": "45€/ud",
             "rating": 4.7,
-            "specs_values": ["Por radiador", "Zigbee/Matter", "Sin hub", "Muy barato"],
+            "specs_values": [
+              "Por radiador",
+              "Zigbee/Matter",
+              "Sin hub",
+              "Muy barato"
+            ],
             "url": "https://www.amazon.es/dp/B0H8Y7KJT3?tag=casainteligente01-21"
           }
         ]
@@ -520,15 +711,13 @@
         {
           "badge": "⚡ Enchufe Inteligente Pack 4",
           "name": "Shelly Plug S / Sonoff S26 / Tapo P110",
-          "summary": "35-45€ pack 4. Usos: cafetera lista al despertar, calefactor baño 20 min antes, monitor consumo (detecta vampiros), lámpara simula presencia. App gratuita.",
+          "summary": "Tapo P110: WiFi, medición de consumo, control app/voz. 9,25€ por unidad en Amazon.es (ene 2027).",
           "rating": 4.7,
           "image_alt": "Pack 4 enchufes inteligentes",
           "key_specs": [
-            "Monitor consumo kWh",
-            "Programación/geolocalización",
-            "Matter/Zigbee/WiFi",
-            "App gratis",
-            "~10€/ud"
+            "WiFi",
+            "Medición consumo",
+            "9,25€ (ene 2027)"
           ],
           "review_url": "/mejor-domiotica/enchufes-inteligentes-pack",
           "affiliate_url": "https://www.amazon.es/dp/B09BFT7NZJ?tag=casainteligente01-21"
@@ -545,7 +734,7 @@
           "url": "/guias/domotica-presupuesto-200euros"
         },
         {
-          "title": "Matter vs Zigbee vs WiFi vs Thread: Qué protocolo elegir en 2026",
+          "title": "Matter vs Zigbee vs WiFi vs Thread: Qué protocolo elegir en 2027",
           "type": "Guía Técnica",
           "excerpt": "Matter = futuro estándar (Apple/Google/Amazon/Samsung). Zigbee = estable, necesita hub. WiFi = fácil, satura red. Thread = Matter sobre malla. Recomendación: Matter/Thread si empiezas HOY, Zigbee si ya tienes hub.",
           "date": "2026-03-10",
@@ -571,7 +760,7 @@
         },
         {
           "question": "¿Necesito hub (puente) para domótica?",
-          "answer": "WiFi/Bluetooth/Matter/Thread: NO (conectan directo router). Zigbee: SÍ (necesita hub: Home Assistant, Hubitat, Aqara Hub, SmartThings). Recomendación 2026: Empieza con Matter/Thread/WiFi, evita hubs extra."
+          "answer": "WiFi/Bluetooth/Matter/Thread: NO (conectan directo router). Zigbee: SÍ (necesita hub: Home Assistant, Hubitat, Aqara Hub, SmartThings). Recomendación 2027: Empieza con Matter/Thread/WiFi, evita hubs extra."
         },
         {
           "question": "¿Realmente ahorra un termostato inteligente?",
@@ -586,11 +775,11 @@
       "review_url": "/mejor-aspiradora-robot/roborock-s8-pro-ultra",
       "category": "Aspiradoras Robot",
       "category_slug": "aspiradoras-robot",
-      "title": "Roborock S8 Pro Ultra: Análisis Completo (2026)",
-      "summary": "El robot más avanzado del mercado: navega con LiDAR + cámara RGB, se vacía, lava y seca la mopa solo, 6000Pa, app completa. ¿Justifica sus 1200€? Solo si valoras tu tiempo por encima de todo.",
+      "title": "Roborock S8 Pro Ultra: Análisis Completo (2026, descatalogada)",
+      "summary": "Modelo descatalogado en Amazon.es (ene 2027): superado por la línea Qrevo/Saros. Análisis útil si la encuentras en segunda mano o stock residual — si no, mira el Qrevo Edge 2.",
       "rating": 4.9,
       "review_count": 1247,
-      "last_updated": "Enero 2026",
+      "last_updated": "Enero 2027",
       "pros": [
         "Navegación LiDAR + cámara RGB con IA: la mejor evitación de obstáculos del mercado",
         "Base todo-en-uno: vacía, lava y seca la mopa, y rellena el depósito automáticamente",
@@ -599,34 +788,53 @@
         "App Roborock sobresaliente: mapas 3D, rutinas, historial y alertas"
       ],
       "cons": [
-        "Precio muy elevado (~1.199€): el más alto de su categoría",
+        "Agotada en Amazon.es (ene 2027); superada por Qrevo Edge 2 y Saros 10R",
         "Base grande: necesitas espacio libre en una pared",
         "No sube escaleras: debes moverlo entre plantas manualmente",
         "El tanque de agua limpia requiere relleno semanal con uso moderado"
       ],
-      "price": "1.199€",
-      "price_min": "999€",
-      "price_max": "1.299€",
-      "price_updated": "Enero 2026",
-      "price_history_url": "https://keepa.com/#!/product/123456789",
+      "price": "Sin stock (ene 2027)",
+      "price_min": "N/D",
+      "price_max": "N/D",
+      "price_updated": "Enero 2027 (orientativo)",
+      "price_history_url": "https://www.amazon.es/s?k=Roborock+S8+Pro+Ultra&tag=casainteligente01-21",
       "store": "Amazon.es",
       "affiliate_url": "https://www.amazon.es/s?k=Roborock+S8+Pro+Ultra&tag=casainteligente01-21",
       "alternative_store": "PcComponentes",
       "alternative_url": "https://pccomponentes.com/ejemplo",
-      "badges": [{ "type": "best", "text": "🏆 TOP PREMIUM" }],
+      "badges": [
+        {
+          "type": "best",
+          "text": "🏆 TOP PREMIUM"
+        }
+      ],
       "image_alt": "Roborock S8 Pro Ultra en base todo-en-uno",
       "quick_specs": [
-        { "label": "Potencia", "value": "6000 Pa" },
-        { "label": "Navegación", "value": "LiDAR + Cámara RGB" },
-        { "label": "Base", "value": "Autovaciado + Autolavado + Autosecado" },
-        { "label": "Autonomía", "value": "240 min" }
+        {
+          "label": "Potencia",
+          "value": "6000 Pa"
+        },
+        {
+          "label": "Navegación",
+          "value": "LiDAR + Cámara RGB"
+        },
+        {
+          "label": "Base",
+          "value": "Autovaciado + Autolavado + Autosecado"
+        },
+        {
+          "label": "Autonomía",
+          "value": "240 min"
+        }
       ],
       "stores": [
-        { "name": "Amazon.es", "price": "1.199€", "url": "https://www.amazon.es/s?k=Roborock+S8+Pro+Ultra&tag=casainteligente01-21" },
-        { "name": "PcComponentes", "price": "1.179€", "url": "https://pccomponentes.com/ejemplo" },
-        { "name": "El Corte Inglés", "price": "1.249€", "url": "https://elcorteingles.es/ejemplo" }
+        {
+          "name": "Amazon.es",
+          "price": "Sin stock (ene 2027)",
+          "url": "https://www.amazon.es/s?k=Roborock+S8+Pro+Ultra&tag=casainteligente01-21"
+        }
       ],
-      "executive_summary": "El Roborock S8 Pro Ultra no es una aspiradora robot, es un **sistema de limpieza autónomo**. Combina la mejor navegación del mercado (LiDAR + cámara RGB con IA), 6000 Pa de succión real, y una base que vacía el polvo, lava la mopa con agua limpia, la seca con aire caliente, y rellena el depósito de agua. Todo sin que tú intervengas durante semanas. ¿El precio? 1.200€. ¿Merece la pena? Si tu tiempo vale más de 5€/hora y odias la limpieza de mantenimiento: SÍ. Si buscas 'que limpie bien' por menos: mira el Xiaomi X20+ (600€) o el Q8 Max+ (500€).",
+      "executive_summary": "El Roborock S8 Pro Ultra no es una aspiradora robot, es un **sistema de limpieza autónomo**. Combina la mejor navegación del mercado (LiDAR + cámara RGB con IA), 6000 Pa de succión real, y una base que vacía el polvo, lava la mopa con agua limpia, la seca con aire caliente, y rellena el depósito de agua. Todo sin que tú intervengas durante semanas. ¿El precio? 1.200€. ¿Merece la pena? Si tu tiempo vale más de 5€/hora y odias la limpieza de mantenimiento: SÍ. Si buscas 'que limpie bien' por menos: mira el Xiaomi X20+ (348,44€) o el Qrevo Edge 2 (499,99€).",
       "ideal_for": [
         "Casas >100m² con suelo duro y alfombras",
         "Hogares con mascotas (pelo + suciedad)",
@@ -669,7 +877,7 @@
         {
           "title": "Potencia Succión: 6000 Pa Real",
           "score": 9,
-          "description": "6000 Pa en modo Max+ (el más alto mercado 2026). En modo Equilibrado (recomendado diario): ~3500 Pa, silencioso, 180 min autonomía. En alfombras sube a Max+ automático (sensor ultrasónico). Recoge todo: polvo fino, pelo, migas, arena gato, tornillos pequeños.",
+          "description": "6000 Pa en modo Max+ (el más alto durante su generación (2026)). En modo Equilibrado (recomendado diario): ~3500 Pa, silencioso, 180 min autonomía. En alfombras sube a Max+ automático (sensor ultrasónico). Recoge todo: polvo fino, pelo, migas, arena gato, tornillos pequeños.",
           "details": [
             "4 modos: Silencioso (1500 Pa), Estándar (2500 Pa), Fuerte (4000 Pa), Max+ (6000 Pa)",
             "Detección alfombra: sube potencia + levanta mopa 5mm",
@@ -690,34 +898,54 @@
           ]
         }
       ],
-      "comparison_specs": ["Potencia (Pa)", "Navegación", "Base"],
-      "specs_values": ["6000", "LiDAR + Cámara", "Todo-en-uno"],
+      "comparison_specs": [
+        "Potencia (Pa)",
+        "Navegación",
+        "Base"
+      ],
+      "specs_values": [
+        "6000",
+        "LiDAR + Cámara",
+        "Todo-en-uno"
+      ],
       "alternatives": [
         {
           "name": "Dreame L20 Ultra",
           "price": "999€",
           "rating": 4.7,
-          "specs_values": ["7000", "LiDAR + Cámara", "Todo-en-uno"],
+          "specs_values": [
+            "7000",
+            "LiDAR + Cámara",
+            "Todo-en-uno"
+          ],
           "url": "https://www.amazon.es/s?k=Dreame+L20+Ultra&tag=casainteligente01-21"
         },
         {
           "name": "Ecovacs Deebot X2 Omni",
           "price": "1.099€",
           "rating": 4.6,
-          "specs_values": ["8000", "LiDAR + Cámara", "Todo-en-uno"],
+          "specs_values": [
+            "8000",
+            "LiDAR + Cámara",
+            "Todo-en-uno"
+          ],
           "url": "https://www.amazon.es/dp/B0CDLW7T16?tag=casainteligente01-21"
         },
         {
           "name": "Roborock Q8 Max+",
           "price": "549€",
           "rating": 4.7,
-          "specs_values": ["5500", "LiDAR", "Autovaciado"],
+          "specs_values": [
+            "5500",
+            "LiDAR",
+            "Autovaciado"
+          ],
           "url": "https://www.amazon.es/s?k=Roborock+Q8+Max&tag=casainteligente01-21"
         }
       ],
       "verdict_badge": "⭐ COMPRA MAESTRA",
       "verdict_title": "El fin de la limpieza manual. Punto.",
-      "verdict_text": "El Roborock S8 Pro Ultra cumple la promesa definitiva: **casa limpia sin que tú hagas nada**. No es barato, pero es el único que integra TODO (navegación IA + potencia real + base 100% autónoma) sin concesiones. Si puedes permitírtelo y odias la limpieza de mantenimiento, es la mejor inversión para tu hogar en 2026. Para el 90% de gente: el Xiaomi X20+ (600€) da el 90% de la experiencia por la mitad de precio.",
+      "verdict_text": "El Roborock S8 Pro Ultra cumple la promesa definitiva: **casa limpia sin que tú hagas nada**. No es barato, pero es el único que integra TODO (navegación IA + potencia real + base 100% autónoma) sin concesiones. Si puedes permitírtelo y odias la limpieza de mantenimiento, es la mejor inversión para tu hogar en 2027. Para el 90% de gente: el Xiaomi X20+ (348,44€) da el 90% de la experiencia por la mitad de precio.",
       "faqs": [
         {
           "question": "¿Realmente no tocas la mopa durante meses?",

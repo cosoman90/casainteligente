@@ -8,7 +8,8 @@
 > - **Search Console**: propiedad verificada + `sitemap.xml` enviado (2027-01-01; el primer envío falló por URLs sin `/` final — corregido 2027-01-01 con canonical/links en trailing slash y re-enviado; «Última lectura» se actualiza tras el siguiente rastreo)
 > - **Indexación**: homepage **indexada**; indexación solicitada para `/mejores/`, 3 categorías y la review del Roborock S8 Pro Ultra
 > - **IndexNow**: enviado (Bing/Yandex), key file `/18e7b74bfa864a6285d568036d49b374.txt` activo
-> - **Afiliados**: Amazon Associates ES — ID de seguimiento `casainteligente01-21`; enlaces reales con ASINs verificados 2026-12-31 (modelos descatalogados llevan enlace de búsqueda tagged)
+> - **Precios/specs validados en Amazon.es (2027-01-01)** por el asistente en el navegador: ver `launch/specs-validacion-*.md`. Enlaces actualizados con tag `casainteligente01-21`; modelos descatalogados sustituidos por sus equivalentes actuales (Conga 9990, Qrevo Edge 2, Rivelia, tado X…). Los precios son orientativos y cambian — revalidar antes de publicar/enviar campañas
+> - **Vídeos IA**: el pipeline de generación de vídeo no tiene créditos (OpenRouter HTTP 402) → **no se generó ningún vídeo**. `marketing/ai-video-scripts.md` contiene 7 guiones listos para generar manualmente con herramientas free (CapCut, Pika/Luma/Kling, ElevenLabs free)
 > - **GitHub Actions**: backup diario + deploy automático a Pages en cada push a `main` (repo local: 5+ commits)
 > - **GA4**: ✅ instalado (2027-01-01) — propiedad `CasaInteligente`, flujo web `https://cosoman90.github.io/casainteligente`, etiqueta de Google `GTM-T3KC5KH3` inyectada en `base.html` (los datos pueden tardar hasta 48h en aparecer)
 > - **Legal**: los 4 documentos siguen siendo borradores — requieren revisión legal antes de monetizar
