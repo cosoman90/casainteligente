@@ -26,7 +26,7 @@ Sitio estático de nicho (aspiradoras robot, freidoras de aire, cafeteras supera
 - **Search Console**: propiedad verificada + `sitemap.xml` enviado
 - **IndexNow**: enviado (Bing/Yandex), key file `/18e7b74bfa864a6285d568036d49b374.txt` activo
 - **Afiliados**: Amazon Associates ES — ID `casainteligente01-21`, ASINs verificados 2026-12-31
-- **GA4**: pendiente — falta aceptar el Acuerdo de Condiciones en la página de Analytics (país=España, checkbox RGPD, "Acepto"); después añadir el gtag con el Measurement ID
+- **GA4**: ✅ instalado (2027-01-01) — propiedad `CasaInteligente`, flujo web `https://cosoman90.github.io/casainteligente`, etiqueta de Google `GTM-T3KC5KH3` (Google Tag Manager, instalación manual recomendada) inyectada en `base.html`
 - **Legal**: los 4 documentos son borradores — revisión legal obligatoria antes de monetizar
 
 ## Desarrollo local
@@ -71,7 +71,7 @@ Limitaciones: los formularios Netlify (newsletter, contacto) no funcionan en Pag
 | ~~Enlaces afiliado `amzn.to/ejemplo-*`~~ | `website/data/sample-products.json`                          | ✅ Aplicado (2026-12-31): ASINs verificados en amazon.es con tag `casainteligente01-21`; modelos descatalogados llevan enlace de búsqueda tagged |
 | Precios aproximados                      | idem                                                         | Actualizar o generarlos con Keepa                                                                                                                |
 | `site_url`                               | `website/data/sample-products.json` → `site_config.site_url` | ✅ Aplicado (2026-12-31): `https://cosoman90.github.io/casainteligente`                                                                          |
-| GA4 Measurement ID                       | `.env` + `base.html`                                         | Añadir el snippet de gtag con tu ID                                                                                                              |
+| ~~GA4 Measurement ID~~                   | `base.html`                                                  | ✅ Aplicado (2027-01-01): etiqueta de Google `GTM-T3KC5KH3` inyectada tras `<head>`                                                              |
 | Aviso legal / privacidad                 | `legal/*.md`                                                 | Revisar con asesor legal ANTES de publicar                                                                                                       |
 | Author name & socials                    | `site_config`                                                | Tu nombre y handles reales                                                                                                                       |
 

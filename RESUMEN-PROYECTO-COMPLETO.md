@@ -9,7 +9,7 @@
 > - **IndexNow**: enviado (Bing/Yandex), key file `/18e7b74bfa864a6285d568036d49b374.txt` activo
 > - **Afiliados**: Amazon Associates ES — ID de seguimiento `casainteligente01-21`; enlaces reales con ASINs verificados 2026-12-31 (modelos descatalogados llevan enlace de búsqueda tagged)
 > - **GitHub Actions**: backup diario + deploy automático a Pages en cada push a `main` (repo local: 5+ commits)
-> - **GA4**: ❌ bloqueado — pendiente de que el usuario acepte el Acuerdo de Condiciones en la página de Analytics (país=España, checkbox RGPD, "Acepto"). Sin Measurement ID → no hay gtag en la web todavía
+> - **GA4**: ✅ instalado (2027-01-01) — propiedad `CasaInteligente`, flujo web `https://cosoman90.github.io/casainteligente`, etiqueta de Google `GTM-T3KC5KH3` inyectada en `base.html` (los datos pueden tardar hasta 48h en aparecer)
 > - **Legal**: los 4 documentos siguen siendo borradores — requieren revisión legal antes de monetizar
 > - **Pendiente manual**: GA4 (usuario), revisión legal (usuario), cuentas redes sociales, grabar vídeos, 3 ventas Amazon en 180 días o suspende cuenta
 >
