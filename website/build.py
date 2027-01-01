@@ -77,8 +77,42 @@ def emit(url_path, rendered):
     PAGES.append(url_path)
 
 
+_EXT_RE = re.compile(
+    r"\.(css|js|svg|png|jpe?g|webp|gif|ico|xml|txt|json|pdf|webmanifest)$", re.I
+)
+
+
+def _with_slash(path):
+    if path == "/" or path.endswith("/"):
+        return path
+    if path == "/404" or _EXT_RE.search(path):
+        return path
+    return path + "/"
+
+
+def _normalize_internal_links():
+    """Añade / final a href/src/action absolutos internos (GitHub Pages
+    sirve directorios con barra; sin ella cada navegación es un 301)."""
+    attr_re = re.compile(r'((?:href|src|action)=")(/[^"#?]*)(")')
+    for html_file in DIST.rglob("*.html"):
+        text = html_file.read_text(encoding="utf-8")
+
+        def repl(m):
+            path = m.group(2)
+            if path.startswith("//") or path.startswith("/assets/"):
+                return m.group(0)
+            return m.group(1) + _with_slash(path) + m.group(3)
+
+        new = attr_re.sub(repl, text)
+        if new != text:
+            html_file.write_text(new, encoding="utf-8")
+
+
 def base_ctx(page_title, meta_description, path, current_page=""):
-    url_path = path.rstrip("/") or "/"
+    stripped = path.strip("/")
+    url_path = f"/{stripped}/" if stripped else "/"
+    if path == "/404":
+        url_path = "/404"  # se sirve como /404.html, sin canonical de directorio
     return {
         "site_name": SITE["site_name"],
         "site_tagline": SITE["site_tagline"],
@@ -521,7 +555,11 @@ def main():
     )
 
     urls = sorted(
-        {p.rstrip("/") or "/" for p in PAGES if p not in ("/404", "/gracias")}
+        {
+            (p if p == "/" or p.endswith("/") else p + "/")
+            for p in PAGES
+            if p not in ("/404", "/gracias")
+        }
     )
     sm = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -532,6 +570,7 @@ def main():
     sm.append("</urlset>")
     (DIST / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     (DIST / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
+    _normalize_internal_links()
 
     print(f"OK — {len(PAGES)} páginas generadas en {DIST}")
 
