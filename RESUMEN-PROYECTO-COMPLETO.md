@@ -5,7 +5,8 @@
 > ## ✅ ESTADO REAL (verificado 2027-01-01)
 >
 > - **Web LIVE**: https://cosoman90.github.io/casainteligente/ (GitHub Pages, repo público `cosoman90/casainteligente`)
-> - **Search Console**: propiedad verificada + `sitemap.xml` enviado (estado de procesado pendiente de Google, sin confirmar "Correcto")
+> - **Search Console**: propiedad verificada + `sitemap.xml` enviado (2027-01-01; el primer envío falló por URLs sin `/` final — corregido 2027-01-01 con canonical/links en trailing slash y re-enviado; «Última lectura» se actualiza tras el siguiente rastreo)
+> - **Indexación**: homepage **indexada**; indexación solicitada para `/mejores/`, 3 categorías y la review del Roborock S8 Pro Ultra
 > - **IndexNow**: enviado (Bing/Yandex), key file `/18e7b74bfa864a6285d568036d49b374.txt` activo
 > - **Afiliados**: Amazon Associates ES — ID de seguimiento `casainteligente01-21`; enlaces reales con ASINs verificados 2026-12-31 (modelos descatalogados llevan enlace de búsqueda tagged)
 > - **GitHub Actions**: backup diario + deploy automático a Pages en cada push a `main` (repo local: 5+ commits)

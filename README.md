@@ -23,7 +23,8 @@ Sitio estático de nicho (aspiradoras robot, freidoras de aire, cafeteras supera
 ## Estado actual (2027-01-01)
 
 - **LIVE**: https://cosoman90.github.io/casainteligente/ (GitHub Pages, repo público `cosoman90/casainteligente`)
-- **Search Console**: propiedad verificada + `sitemap.xml` enviado
+- **Search Console**: propiedad verificada + `sitemap.xml` enviado (2027-01-01; el primer envío falló por URLs sin `/` final — corregido 2027-01-01 con canonical/links en trailing slash y re-enviado; «Última lectura» se actualiza tras el siguiente rastreo)
+- **Indexación**: homepage **indexada** ("La URL está en Google"); indexación solicitada para `/mejores/`, 3 categorías y la review del Roborock S8 Pro Ultra
 - **IndexNow**: enviado (Bing/Yandex), key file `/18e7b74bfa864a6285d568036d49b374.txt` activo
 - **Afiliados**: Amazon Associates ES — ID `casainteligente01-21`, ASINs verificados 2026-12-31
 - **GA4**: ✅ instalado (2027-01-01) — propiedad `CasaInteligente`, flujo web `https://cosoman90.github.io/casainteligente`, etiqueta de Google `GTM-T3KC5KH3` (Google Tag Manager, instalación manual recomendada) inyectada en `base.html`
