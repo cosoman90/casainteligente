@@ -20,6 +20,15 @@ Sitio estático de nicho (aspiradoras robot, freidoras de aire, cafeteras supera
 └── .env.template           # Variables (copiar a .env, nunca commitear)
 ```
 
+## Estado actual (2027-01-01)
+
+- **LIVE**: https://cosoman90.github.io/casainteligente/ (GitHub Pages, repo público `cosoman90/casainteligente`)
+- **Search Console**: propiedad verificada + `sitemap.xml` enviado
+- **IndexNow**: enviado (Bing/Yandex), key file `/18e7b74bfa864a6285d568036d49b374.txt` activo
+- **Afiliados**: Amazon Associates ES — ID `casainteligente01-21`, ASINs verificados 2026-12-31
+- **GA4**: pendiente — falta aceptar el Acuerdo de Condiciones en la página de Analytics (país=España, checkbox RGPD, "Acepto"); después añadir el gtag con el Measurement ID
+- **Legal**: los 4 documentos son borradores — revisión legal obligatoria antes de monetizar
+
 ## Desarrollo local
 
 ```powershell
@@ -61,7 +70,7 @@ Limitaciones: los formularios Netlify (newsletter, contacto) no funcionan en Pag
 | ---------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | ~~Enlaces afiliado `amzn.to/ejemplo-*`~~ | `website/data/sample-products.json`                          | ✅ Aplicado (2026-12-31): ASINs verificados en amazon.es con tag `casainteligente01-21`; modelos descatalogados llevan enlace de búsqueda tagged |
 | Precios aproximados                      | idem                                                         | Actualizar o generarlos con Keepa                                                                                                                |
-| `site_url`                               | `website/data/sample-products.json` → `site_config.site_url` | `https://casainteligente.es` (o el dominio Netlify)                                                                                              |
+| `site_url`                               | `website/data/sample-products.json` → `site_config.site_url` | ✅ Aplicado (2026-12-31): `https://cosoman90.github.io/casainteligente`                                                                          |
 | GA4 Measurement ID                       | `.env` + `base.html`                                         | Añadir el snippet de gtag con tu ID                                                                                                              |
 | Aviso legal / privacidad                 | `legal/*.md`                                                 | Revisar con asesor legal ANTES de publicar                                                                                                       |
 | Author name & socials                    | `site_config`                                                | Tu nombre y handles reales                                                                                                                       |
