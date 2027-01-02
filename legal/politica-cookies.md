@@ -1,7 +1,8 @@
 # Política de Cookies
+
 ## Borrador sujeto a revisión legal profesional
 
-**Última actualización**: [Fecha]
+**Última actualización**: Enero 2027
 **Versión**: 1.0
 
 ---
@@ -16,13 +17,13 @@ Otras tecnologías similares: **LocalStorage, SessionStorage, píxeles de seguim
 
 ## 2. TIPOS DE COOKIES SEGÚN SU FINALIDAD
 
-| Categoría | Finalidad | Consentimiento |
-|-----------|-----------|----------------|
-| **Técnicas / Necesarias** | Permiten el funcionamiento básico: navegación, seguridad, sesión, preferencias de consentimiento. Sin ellas el sitio no funciona correctamente. | **No requieren consentimiento** (Art. 22.2 LSSI / Art. 6.1.f RGPD - interés legítimo) |
-| **Analíticas / Estadísticas** | Miden cómo interactúan los usuarios: páginas vistas, tiempo, origen, dispositivo. Ayudan a mejorar contenidos y usabilidad. | **Requieren consentimiento** (Art. 6.1.a RGPD) |
-| **De preferencias / Personalización** | Recuerdan tus elecciones: idioma, región, tema claro/oscuro, productos vistos recientemente. | **Requieren consentimiento** (salvo que sean estrictamente necesarias para servicio solicitado) |
-| **De marketing / Publicidad comportamental** | Rastrean tu navegación para mostrar anuncios personalizados en otros sitios. Crean perfiles de intereses. | **Requieren consentimiento explícito** (Art. 6.1.a RGPD) |
-| **De afiliados / Redes sociales** | Permiten botones "Compartir", enlaces de afiliado trackeados, píxeles de conversión. | **Requieren consentimiento** |
+| Categoría                                    | Finalidad                                                                                                                                       | Consentimiento                                                                                  |
+| -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| **Técnicas / Necesarias**                    | Permiten el funcionamiento básico: navegación, seguridad, sesión, preferencias de consentimiento. Sin ellas el sitio no funciona correctamente. | **No requieren consentimiento** (Art. 22.2 LSSI / Art. 6.1.f RGPD - interés legítimo)           |
+| **Analíticas / Estadísticas**                | Miden cómo interactúan los usuarios: páginas vistas, tiempo, origen, dispositivo. Ayudan a mejorar contenidos y usabilidad.                     | **Requieren consentimiento** (Art. 6.1.a RGPD)                                                  |
+| **De preferencias / Personalización**        | Recuerdan tus elecciones: idioma, región, tema claro/oscuro, productos vistos recientemente.                                                    | **Requieren consentimiento** (salvo que sean estrictamente necesarias para servicio solicitado) |
+| **De marketing / Publicidad comportamental** | Rastrean tu navegación para mostrar anuncios personalizados en otros sitios. Crean perfiles de intereses.                                       | **Requieren consentimiento explícito** (Art. 6.1.a RGPD)                                        |
+| **De afiliados / Redes sociales**            | Permiten botones "Compartir", enlaces de afiliado trackeados, píxeles de conversión.                                                            | **Requieren consentimiento**                                                                    |
 
 ---
 
@@ -30,12 +31,12 @@ Otras tecnologías similares: **LocalStorage, SessionStorage, píxeles de seguim
 
 ### 3.1 Cookies Técnicas / Necesarias (Siempre activas)
 
-| Nombre | Proveedor | Finalidad | Duración |
-|--------|-----------|-----------|----------|
-| `cookie_consent` | Propia | Guarda tus preferencias de consentimiento (qué categorías aceptaste) | 1 año |
-| `session_id` | Propia / Netlify | Identifica tu sesión para formularios, carrito (si aplica), seguridad | Sesión / 24h |
-| `csrf_token` | Propia | Protección contra ataques CSRF en formularios | Sesión |
-| `language` | Propia | Recuerda tu idioma preferido (es) | 1 año |
+| Nombre           | Proveedor        | Finalidad                                                             | Duración     |
+| ---------------- | ---------------- | --------------------------------------------------------------------- | ------------ |
+| `cookie_consent` | Propia           | Guarda tus preferencias de consentimiento (qué categorías aceptaste)  | 1 año        |
+| `session_id`     | Propia / Netlify | Identifica tu sesión para formularios, carrito (si aplica), seguridad | Sesión / 24h |
+| `csrf_token`     | Propia           | Protección contra ataques CSRF en formularios                         | Sesión       |
+| `language`       | Propia           | Recuerda tu idioma preferido (es)                                     | 1 año        |
 
 **Base legal**: Interés legítimo (Art. 6.1.f RGPD) / Excepción Art. 22.2 LSSI. **No se pueden desactivar** desde el banner, pero puedes bloquearlas en tu navegador (el sitio puede no funcionar bien).
 
@@ -43,14 +44,15 @@ Otras tecnologías similares: **LocalStorage, SessionStorage, píxeles de seguim
 
 ### 3.2 Cookies Analíticas (Requieren tu consentimiento)
 
-| Nombre | Proveedor | Finalidad | Duración |
-|--------|-----------|-----------|----------|
-| `_ga` | Google Analytics 4 | Distingue usuarios únicos (ID anonimizado) | 14 meses |
-| `_ga_XXXXXXXX` | Google Analytics 4 | Persiste estado de sesión | 14 meses |
-| `_gid` | Google Analytics 4 | Distingue usuarios (24h) | 24 horas |
-| `_gat` | Google Analytics 4 | Limita porcentaje de peticiones | 1 minuto |
+| Nombre         | Proveedor          | Finalidad                                  | Duración |
+| -------------- | ------------------ | ------------------------------------------ | -------- |
+| `_ga`          | Google Analytics 4 | Distingue usuarios únicos (ID anonimizado) | 14 meses |
+| `_ga_XXXXXXXX` | Google Analytics 4 | Persiste estado de sesión                  | 14 meses |
+| `_gid`         | Google Analytics 4 | Distingue usuarios (24h)                   | 24 horas |
+| `_gat`         | Google Analytics 4 | Limita porcentaje de peticiones            | 1 minuto |
 
 **Configuración de privacidad aplicada**:
+
 - **IP anonimizada** (`anonymize_ip: true`) → Último octeto truncado antes de almacenar.
 - **Google Signals DESACTIVADO** → No cruza datos con cuentas Google logueadas.
 - **Compartir datos con Google DESACTIVADO** → Solo para analítica del sitio.
@@ -66,10 +68,10 @@ Otras tecnologías similares: **LocalStorage, SessionStorage, píxeles de seguim
 
 Cuando haces clic en un enlace de afiliado (🔗), la tienda de destino (Amazon.es, etc.) puede colocar sus propias cookies para rastrear la venta y asignarnos comisión. **Nosotros no controlamos ni accedemos a esas cookies**.
 
-| Proveedor | Finalidad | Control |
-|-----------|-----------|---------|
+| Proveedor                         | Finalidad                                                | Control                                                                                                                    |
+| --------------------------------- | -------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | **Amazon Associates (Amazon EU)** | Cookie de sesión + tracking 24h para atribución de venta | Gestionada por Amazon. Ver [Política cookies Amazon](https://www.amazon.es/gp/help/customer/display.html?nodeId=201909010) |
-| **Otros programas afiliados** | Según cada programa (Awin, TradeTracker, etc.) | Gestionadas por cada red |
+| **Otros programas afiliados**     | Según cada programa (Awin, TradeTracker, etc.)           | Gestionadas por cada red                                                                                                   |
 
 **Base legal**: Consentimiento (Art. 6.1.a RGPD) para la colocación del enlace trackeado. La cookie la pone el comerciante, no nosotros.
 
@@ -77,12 +79,12 @@ Cuando haces clic en un enlace de afiliado (🔗), la tienda de destino (Amazon.
 
 ### 3.4 Cookies de Terceros Integrados (Requieren consentimiento)
 
-| Servicio | Finalidad | Cookies típicas |
-|----------|-----------|-----------------|
-| **YouTube (vídeos incrustados)** | Reproducción, preferencias, analíticas de vídeo | `YSC`, `VISITOR_INFO1_LIVE`, `PREF` (Google) |
-| **Twitter/X (tuits incrustados)** | Visualización, analíticas | `guest_id`, `personalization_id` |
-| **Instagram/Meta (posts incrustados)** | Visualización, analíticas | `datr`, `dpr`, `wd` |
-| **Google Fonts (fuentes web)** | Carga de tipografías (sin cookies, pero request a Google) | Ninguna (request anonimizado) |
+| Servicio                               | Finalidad                                                 | Cookies típicas                              |
+| -------------------------------------- | --------------------------------------------------------- | -------------------------------------------- |
+| **YouTube (vídeos incrustados)**       | Reproducción, preferencias, analíticas de vídeo           | `YSC`, `VISITOR_INFO1_LIVE`, `PREF` (Google) |
+| **Twitter/X (tuits incrustados)**      | Visualización, analíticas                                 | `guest_id`, `personalization_id`             |
+| **Instagram/Meta (posts incrustados)** | Visualización, analíticas                                 | `datr`, `dpr`, `wd`                          |
+| **Google Fonts (fuentes web)**         | Carga de tipografías (sin cookies, pero request a Google) | Ninguna (request anonimizado)                |
 
 **Nota**: Intentamos usar **modo "privacy-enhanced" / "no-cookie"** donde está disponible (ej. `youtube-nocookie.com`). Si no está disponible, estas cookies solo se cargan si das consentimiento a "Cookies de terceros" o "Marketing".
 
@@ -99,6 +101,7 @@ Al acceder por primera vez (o tras borrar cookies), verás un banner con:
 5. **Información clara**: "Usamos cookies propias y de terceros para analizar el tráfico, mejorar la web y gestionar enlaces de afiliado. Puedes aceptar, rechazar o configurar."
 
 **Requisitos cumplidos (Guía AEPD / RGPD)**:
+
 - ✅ Información por capas (banner + política completa)
 - ✅ Consentimiento libre, informado, específico, inequívoco (acción clara: click botón)
 - ✅ Granularidad por finalidades (no todo o nada)
@@ -113,28 +116,32 @@ Al acceder por primera vez (o tras borrar cookies), verás un banner con:
 ## 5. CÓMO GESTIONAR / ELIMINAR COOKIES
 
 ### 5.1 Desde nuestro banner (en cualquier momento)
+
 - Click en icono **🍪 "Configurar cookies"** (esquina inferior / pie de página)
 - Modifica preferencias por categorías
 - Click "Guardar preferencias"
 
 ### 5.2 Desde tu navegador (control total)
+
 Todos los navegadores permiten ver, bloquear, eliminar cookies:
 
-| Navegador | Ruta típica |
-|-----------|-------------|
-| **Chrome** | Configuración → Privacidad y seguridad → Cookies y otros datos de sitios |
-| **Firefox** | Configuración → Privacidad y seguridad → Cookies y datos del sitio |
-| **Safari** | Preferencias → Privacidad → Gestionar datos de sitios web |
-| **Edge** | Configuración → Cookies y permisos del sitio → Administrar y eliminar cookies |
-| **Brave** | Configuración → Escudos → Cookies |
+| Navegador   | Ruta típica                                                                   |
+| ----------- | ----------------------------------------------------------------------------- |
+| **Chrome**  | Configuración → Privacidad y seguridad → Cookies y otros datos de sitios      |
+| **Firefox** | Configuración → Privacidad y seguridad → Cookies y datos del sitio            |
+| **Safari**  | Preferencias → Privacidad → Gestionar datos de sitios web                     |
+| **Edge**    | Configuración → Cookies y permisos del sitio → Administrar y eliminar cookies |
+| **Brave**   | Configuración → Escudos → Cookies                                             |
 
 **Ejemplo: Eliminar solo nuestras cookies**:
+
 1. Abre la gestión de cookies de tu navegador
 2. Busca `[tudominio.com]`
 3. Elimina las que quieras (o todas)
 4. Recarga la página → Volverá a salir el banner
 
 ### 5.3 Extensiones recomendadas (opcional)
+
 - **uBlock Origin** (bloqueo tracker + cookies terceros)
 - **Privacy Badger** (aprendizaje automático de trackers)
 - **Cookie AutoDelete** (elimina cookies al cerrar pestaña)
@@ -145,11 +152,13 @@ Todos los navegadores permiten ver, bloquear, eliminar cookies:
 ## 6. COOKIES Y PROTECCIÓN DE DATOS (RGPD)
 
 ### Datos personales en cookies
+
 - **IP anonimizada** en Google Analytics → Dato personal pseudonimizado.
 - **ID de usuario GA4** (`_ga`) → Identificador aleatorio, no vinculado a tu identidad real por nosotros.
 - **Consentimiento** (`cookie_consent`) → Almacena categorías aceptadas + timestamp + hash IP (para prueba).
 
 ### Tus derechos sobre cookies (Art. 15-22 RGPD)
+
 - **Acceso**: Qué cookies tenemos, qué datos contienen.
 - **Supresión**: Pedirnos que eliminemos tus datos de cookies (borramos `cookie_consent` y datos GA4 asociados a tu ID).
 - **Oposición**: Rechazar analíticas / marketing via banner o navegador.
@@ -162,6 +171,7 @@ Todos los navegadores permiten ver, bloquear, eliminar cookies:
 ## 7. ACTUALIZACIONES DE ESTA POLÍTICA
 
 Revisaremos esta política al menos **anualmente** o cuando:
+
 - Cambien las cookies que usamos (nuevos servicios, proveedores).
 - Cambie la normativa (AEPD, RGPD, ePrivacy).
 - Cambie nuestra configuración técnica (ej. activar Google Signals).
@@ -182,25 +192,27 @@ Dudas sobre esta Política de Cookies o tus preferencias:
 ## ANEXO: TEXTO PARA BANNER (Capa 1 - Texto visible en banner)
 
 ### Versión corta (Banner principal):
+
 > **Usamos cookies propias y de terceros** para analizar el tráfico, mejorar la web y gestionar enlaces de afiliado (🔗). Puedes **aceptar todas**, **rechazar las no necesarias** o **configurar tus preferencias**. Más información en nuestra [Política de Cookies](/politica-cookies).
-> 
+>
 > [Aceptar todas] [Rechazar no necesarias] [Configurar]
 
 ### Versión panel granular (Capa 2 - Al click "Configurar"):
+
 > **Configura tus preferencias de cookies**
-> 
+>
 > **☑ Técnicas / Necesarias** (Siempre activas)  
-> *Permiten navegación, seguridad, guardar tus preferencias. No se pueden desactivar.*
-> 
+> _Permiten navegación, seguridad, guardar tus preferencias. No se pueden desactivar._
+>
 > **☐ Analíticas / Estadísticas**  
-> *Google Analytics 4 (IP anonimizada). Nos ayudan a mejorar contenidos. [Más info](/politica-cookies#analiticas)*
-> 
+> _Google Analytics 4 (IP anonimizada). Nos ayudan a mejorar contenidos. [Más info](/politica-cookies#analiticas)_
+>
 > **☐ Afiliados / Tracking conversión**  
-> *Enlaces a Amazon/es y otras tiendas con cookie de atribución de venta. [Más info](/politica-cookies#afiliados)*
-> 
+> _Enlaces a Amazon/es y otras tiendas con cookie de atribución de venta. [Más info](/politica-cookies#afiliados)_
+>
 > **☐ Terceros / Redes sociales**  
-> *Vídeos YouTube, tuits X, posts Instagram incrustados. [Más info](/politica-cookies#terceros)*
-> 
+> _Vídeos YouTube, tuits X, posts Instagram incrustados. [Más info](/politica-cookies#terceros)_
+>
 > [Guardar preferencias] [Aceptar todas] [Rechazar no necesarias]
 
 ---

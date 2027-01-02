@@ -1,37 +1,55 @@
-{% extends "base.html" %}
-
-{% block content %}
+{% extends "base.html" %} {% block content %}
 <nav class="breadcrumb" aria-label="Ruta de navegación">
-    <div class="container">
-        <ol class="breadcrumb-list">
-            <li><a href="/">Inicio</a></li>
-            <li><a href="/categorias/{{ stub.category_slug }}">{{ stub.category_name }}</a></li>
-            <li aria-current="page">{{ stub.title }}</li>
-        </ol>
-    </div>
+  <div class="container">
+    <ol class="breadcrumb-list">
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/categorias/{{ stub.category_slug }}">{{ stub.category_name }}</a></li>
+      <li aria-current="page">{{ stub.title }}</li>
+    </ol>
+  </div>
 </nav>
 
-<div class="container" style="max-width: 860px; padding: 2rem 1rem;">
-    <span class="guide-type">{{ stub.type }}</span>
-    <h1 class="section-title" style="margin-top: 0.5rem;">{{ stub.title }}</h1>
-    <p class="guide-meta" style="margin: 0.5rem 0 1.5rem;">
-        <time datetime="{{ stub.date }}">{{ stub.formatted_date }}</time>
-        <span class="guide-read-time">{{ stub.read_time }} min lectura</span>
-    </p>
+<div class="container" style="max-width: 860px; padding: 2rem 1rem">
+  <span class="guide-type">{{ stub.type }}</span>
+  <h1 class="section-title" style="margin-top: 0.5rem">{{ stub.title }}</h1>
+  <p class="guide-meta" style="margin: 0.5rem 0 1.5rem">
+    <time datetime="{{ stub.date }}">{{ stub.formatted_date }}</time>
+    <span class="guide-read-time">{{ stub.read_time }} min lectura</span>
+  </p>
 
-    <p class="product-summary-large">{{ stub.excerpt }}</p>
+  <p class="product-summary-large">{{ stub.excerpt }}</p>
 
-    <p style="background: var(--color-surface, #f9fafb); border-left: 4px solid var(--color-primary, #2563eb); padding: 1rem; border-radius: 8px; line-height: 1.6;">
-        <strong>Guía en preparación.</strong> Estamos escribiendo el contenido completo de esta guía
-        (checklist descargable, tablas y ejemplos reales incluidos). Mientras tanto, visita la
-        <a href="/categorias/{{ stub.category_slug }}">categoría {{ stub.category_name }}</a>, donde ya encontrarás
-        nuestras recomendaciones actualizadas.
-    </p>
+  <p
+    style="
+      background: var(--color-surface, #f9fafb);
+      border-left: 4px solid var(--color-primary, #2563eb);
+      padding: 1rem;
+      border-radius: 8px;
+      line-height: 1.6;
+    "
+  >
+    <strong>Guía en preparación.</strong> Estamos escribiendo el contenido completo de esta guía
+    (checklist descargable, tablas y ejemplos reales incluidos). Mientras tanto, visita la
+    <a href="/categorias/{{ stub.category_slug }}">categoría {{ stub.category_name }}</a>, donde ya
+    encontrarás nuestras recomendaciones actualizadas.
+  </p>
 
-    <form class="newsletter-form" action="/gracias" method="POST" data-netlify="true" name="newsletter" style="margin-top: 1.5rem; max-width: 420px;">
-        <input type="hidden" name="form-name" value="newsletter">
-        <input type="email" name="email" placeholder="tu@email.com" required aria-label="Email" style="padding: 0.6rem;">
-        <button type="submit" class="btn btn-primary">Avisarme cuando se publique</button>
-    </form>
+  <form
+    class="newsletter-form"
+    action="https://formspree.io/f/xxxxxxx"
+    method="POST"
+    style="margin-top: 1.5rem; max-width: 420px"
+  >
+    <input
+      type="email"
+      name="email"
+      placeholder="tu@email.com"
+      required
+      aria-label="Email"
+      style="padding: 0.6rem"
+    />
+    <button type="submit" class="btn btn-primary">Avisarme cuando se publique</button>
+  </form>
+  <p class="form-note"><small>Requiere configurar Formspree/endpoint real.</small></p>
 </div>
 {% endblock %}

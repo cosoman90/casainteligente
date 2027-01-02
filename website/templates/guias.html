@@ -1,0 +1,77 @@
+{% extends "base.html" %} {% block content %}
+<nav class="breadcrumb" aria-label="Ruta de navegación">
+  <div class="container">
+    <ol class="breadcrumb-list">
+      <li><a href="/">Inicio</a></li>
+      <li aria-current="page">Guías de Compra</li>
+    </ol>
+  </div>
+</nav>
+
+<div class="container">
+  <header class="page-header">
+    <h1 class="page-title">Todas las Guías de Compra</h1>
+    <p class="page-subtitle">
+      Aprende a elegir el mejor producto para tu hogar con nuestras guías detalladas
+    </p>
+  </header>
+
+  <div class="guides-grid">
+    {% for guide in all_guides %}
+    <article class="guide-card">
+      <div class="guide-image" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+          <polyline points="14 2 14 8 20 8" />
+          <line x1="16" y1="13" x2="8" y2="13" />
+          <line x1="16" y1="17" x2="8" y2="17" />
+          <polyline points="10 9 9 9 8 9" />
+        </svg>
+      </div>
+      <div class="guide-content">
+        <span class="guide-category">{{ guide.category }}</span>
+        <h3 class="guide-title">{{ guide.title }}</h3>
+        <p class="guide-excerpt">{{ guide.excerpt }}</p>
+        <div class="guide-meta">
+          <time datetime="{{ guide.date }}">{{ guide.formatted_date }}</time>
+          <span class="guide-read-time">{{ guide.read_time }} min lectura</span>
+        </div>
+        <a href="{{ guide.url }}" class="guide-link" aria-label="Leer guía: {{ guide.title }}">
+          Leer guía completa
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  {% if all_guides|length == 0 %}
+  <div class="empty-state">
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.5"
+      aria-hidden="true"
+    >
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+      <polyline points="14 2 14 8 20 8" />
+      <line x1="16" y1="13" x2="8" y2="13" />
+      <line x1="16" y1="17" x2="8" y2="17" />
+      <polyline points="10 9 9 9 8 9" />
+    </svg>
+    <h2>Próximamente</h2>
+    <p>Estamos preparando guías detalladas para cada categoría. Vuelve pronto.</p>
+    <a href="/categorias" class="btn btn-primary">Ver Categorías</a>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

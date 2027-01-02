@@ -1,15 +1,29 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <!-- Google Tag (vía Google Tag Manager, instalación manual recomendada por Analytics) -->
+    <!-- Google Tag Manager (con consent mode v2) -->
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T3KC5KH3"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
         dataLayer.push(arguments);
       }
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+      });
       gtag('js', new Date());
     </script>
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-T3KC5KH3"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
     <meta name="google-site-verification" content="SEwym3y-SOEtcZ3qH8bttDuhGTLnf9lGgjRxlkD3dWc" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -180,13 +194,10 @@
             <p>Recibe las mejores ofertas y guías en tu email.</p>
             <form
               class="newsletter-form"
-              action="/gracias"
+              action="https://formspree.io/f/xxxxxxx"
               method="POST"
-              data-netlify="true"
-              name="newsletter"
               aria-label="Suscripción newsletter"
             >
-              <input type="hidden" name="form-name" value="newsletter" />
               <input
                 type="email"
                 name="email"
@@ -196,7 +207,10 @@
               />
               <button type="submit" class="btn btn-primary">Suscribirse</button>
             </form>
-            <p class="newsletter-note">Sin spam. Cancela cuando quieras.</p>
+            <p class="newsletter-note">
+              Sin spam. Cancela cuando quieras.
+              <small>Requiere configurar Formspree/endpoint real.</small>
+            </p>
           </div>
         </div>
 

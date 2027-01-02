@@ -1,7 +1,7 @@
 name: Daily Backup
 on:
   schedule:
-    - cron: '0 3 * * *'  # 03:00 UTC cada día
+    - cron: '0 3 * * *' # 03:00 UTC cada día
   workflow_dispatch:
 
 permissions:
@@ -13,18 +13,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install jinja2 markupsafe
+
       - name: Build site
         run: python website/build.py
 
+      - name: Set date
+        id: date
+        run: echo "DATE=$(date +%F)" >> $GITHUB_OUTPUT
+
       - name: Create tarball
-        run: tar -czf website-backup-$(date +%F).tar.gz website/
+        run: tar -czf website-backup-${{ steps.date.outputs.DATE }}.tar.gz website/
 
       - name: Upload to GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: backup-$(date +%F)
-          name: "Backup $(date +%F)"
-          files: website-backup-$(date +%F).tar.gz
+          tag_name: backup-${{ steps.date.outputs.DATE }}
+          name: 'Backup ${{ steps.date.outputs.DATE }}'
+          files: website-backup-${{ steps.date.outputs.DATE }}.tar.gz
           prerelease: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

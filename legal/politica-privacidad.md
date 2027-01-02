@@ -1,17 +1,18 @@
 # Política de Privacidad
+
 ## Borrador sujeto a revisión legal profesional
 
-**Última actualización**: [Fecha]
+**Última actualización**: Enero 2027
 **Versión**: 1.0
 
 ---
 
 ## 1. RESPONSABLE DEL TRATAMIENTO
 
-**Identidad**: [Tu Nombre Completo / Razón Social]
-**NIF/NIE/CIF**: [Tu NIF/NIE/CIF]
-**Dirección postal**: [Tu Dirección Completa, España]
-**Email**: [tu@email.com]
+**Identidad**: CasaInteligente
+**NIF/NIE/CIF**: [Pendiente - completar con tu NIF/NIE/CIF]
+**Dirección postal**: España
+**Email**: contacto@casainteligente.es
 **Actividad**: Publicación de contenido editorial y marketing de afiliación
 
 ---
@@ -33,7 +34,9 @@ Tratamos tus datos personales bajo los siguientes principios (RGPD Art. 5):
 ## 3. QUÉ DATOS PERSONALES RECOGEMOS Y POR QUÉ
 
 ### 3.1 Datos de navegación (Automáticos)
+
 Al visitar el Sitio Web, nuestros servidores y herramientas de analítica recogen automáticamente:
+
 - **Dirección IP** (anonimizada en Google Analytics)
 - **Tipo y versión del navegador**
 - **Sistema operativo**
@@ -47,7 +50,9 @@ Al visitar el Sitio Web, nuestros servidores y herramientas de analítica recoge
 **Conservación**: 14 meses (configuración GA4 estándar), luego anonimización automática.
 
 ### 3.2 Datos de formulario de newsletter (Voluntarios)
+
 Al suscribirte a la newsletter:
+
 - **Email** (obligatorio)
 - **Nombre** (opcional, para personalización)
 - **Preferencias de categoría** (opcional: aspiradoras, airfryers, café, domótica)
@@ -59,7 +64,9 @@ Al suscribirte a la newsletter:
 **Conservación**: Mientras mantengas la suscripción activa + 12 meses tras baja.
 
 ### 3.3 Datos de formulario de contacto (Voluntarios)
+
 Al escribirnos:
+
 - **Nombre**
 - **Email**
 - **Asunto y mensaje**
@@ -70,6 +77,7 @@ Al escribirnos:
 **Conservación**: 12 meses tras resolución de la consulta.
 
 ### 3.4 Datos de comentarios (Si se habilitan)
+
 - **Nombre/nickname**
 - **Email** (no público)
 - **Comentario**
@@ -80,6 +88,7 @@ Al escribirnos:
 **Conservación**: Mientras el comentario esté publicado + 12 meses.
 
 ### 3.5 Cookies y tecnologías similares
+
 Ver **Política de Cookies** (documento separado) para detalle completo.
 
 ---
@@ -90,13 +99,13 @@ Ver **Política de Cookies** (documento separado) para detalle completo.
 
 Compartimos datos únicamente con **encargados de tratamiento** que nos prestan servicios necesarios, bajo contrato con cláusulas tipo UE:
 
-| Encargado | Servicio | Ubicación | Garantías |
-|-----------|----------|-----------|-----------|
-| **Google LLC** | Google Analytics 4, Search Console | EE. UU. | Cláusulas contractuales tipo + Marco de Privacidad UE-EE.UU. |
-| **Netlify / Proveedor hosting** | Alojamiento web, CDN, formularios | UE / EE. UU. | Cláusulas contractuales tipo |
-| **Brevo / MailerLite** | Email marketing (newsletter) | UE | Cláusulas contractuales tipo + Servidores en UE |
-| **GitHub / GitLab** | Control de versiones, CI/CD | EE. UU. | Cláusulas contractuales tipo |
-| **Amazon EU** | Programa de afiliados (solo datos de clics/ventas agregados, no datos personales tuyos) | UE | Contrato de afiliado |
+| Encargado                       | Servicio                                                                                | Ubicación    | Garantías                                                    |
+| ------------------------------- | --------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------------ |
+| **Google LLC**                  | Google Analytics 4, Search Console                                                      | EE. UU.      | Cláusulas contractuales tipo + Marco de Privacidad UE-EE.UU. |
+| **Netlify / Proveedor hosting** | Alojamiento web, CDN, formularios                                                       | UE / EE. UU. | Cláusulas contractuales tipo                                 |
+| **Brevo / MailerLite**          | Email marketing (newsletter)                                                            | UE           | Cláusulas contractuales tipo + Servidores en UE              |
+| **GitHub / GitLab**             | Control de versiones, CI/CD                                                             | EE. UU.      | Cláusulas contractuales tipo                                 |
+| **Amazon EU**                   | Programa de afiliados (solo datos de clics/ventas agregados, no datos personales tuyos) | UE           | Contrato de afiliado                                         |
 
 **Transferencias internacionales**: Algunas herramientas (Google, GitHub) procesan datos en EE. UU. Utilizamos **Cláusulas Contractuales Tipo (SCC)** aprobadas por la Comisión Europea y, cuando aplica, el **Marco de Privacidad de Datos UE-EE.UU.** (Data Privacy Framework).
 
@@ -106,15 +115,15 @@ Compartimos datos únicamente con **encargados de tratamiento** que nos prestan 
 
 Puedes ejercer en cualquier momento, gratis y sin formalismos complejos:
 
-| Derecho | Qué implica |
-|---------|-------------|
-| **Acceso** | Saber si tratamos tus datos, cuáles, para qué, con quién se comparten, plazo conservación. |
-| **Rectificación** | Corregir datos inexactos o incompletos. |
-| **Supresión ("olvido")** | Borrar tus datos cuando ya no sean necesarios, retires consentimiento, te opongas, o se hayan tratado ilícitamente. |
-| **Limitación** | Marcar tus datos para que solo se conserven (no se usen) mientras se verifica una impugnación, reclamación, etc. |
-| **Portabilidad** | Recibir tus datos en formato estructurado, de uso común y lectura mecánica, o transmitirlos a otro responsable. |
-| **Oposición** | Oponerte al tratamiento por interés legítimo (ej. analítica) o marketing directo. |
-| **No decisiones automatizadas** | Derecho a no ser objeto de decisiones basadas únicamente en tratamiento automatizado (no aplicamos). |
+| Derecho                         | Qué implica                                                                                                         |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| **Acceso**                      | Saber si tratamos tus datos, cuáles, para qué, con quién se comparten, plazo conservación.                          |
+| **Rectificación**               | Corregir datos inexactos o incompletos.                                                                             |
+| **Supresión ("olvido")**        | Borrar tus datos cuando ya no sean necesarios, retires consentimiento, te opongas, o se hayan tratado ilícitamente. |
+| **Limitación**                  | Marcar tus datos para que solo se conserven (no se usen) mientras se verifica una impugnación, reclamación, etc.    |
+| **Portabilidad**                | Recibir tus datos en formato estructurado, de uso común y lectura mecánica, o transmitirlos a otro responsable.     |
+| **Oposición**                   | Oponerte al tratamiento por interés legítimo (ej. analítica) o marketing directo.                                   |
+| **No decisiones automatizadas** | Derecho a no ser objeto de decisiones basadas únicamente en tratamiento automatizado (no aplicamos).                |
 
 **Cómo ejercerlos**: Email a **[tu@email.com]** con asunto **"Derechos RGPD - [Tu Nombre]"** e indicando el derecho que ejerces. Responderemos en **1 mes** (ampliable 2 meses si complejidad).
 
@@ -140,15 +149,15 @@ Aplicamos medidas técnicas y organizativas apropiadas al riesgo (Art. 32 RGPD):
 
 ## 7. CONSERVACIÓN DE DATOS
 
-| Tipo de dato | Plazo de conservación | Criterio |
-|--------------|----------------------|----------|
-| Analítica web (GA4) | 14 meses | Configuración estándar GA4 + anonimización IP |
-| Newsletter (suscriptores activos) | Mientras dure suscripción + 12 meses | Baja = supresión |
-| Newsletter (bajas) | 12 meses tras baja | Supresión automática |
-| Formulario contacto | 12 meses tras resolución | Supresión automática |
-| Comentarios | Mientras publicados + 12 meses | Supresión si se elimina comentario |
-| Logs servidor (IP, acceso) | 30 días | Rotación automática logs |
-| Backups | 30 días | Rotación automática |
+| Tipo de dato                      | Plazo de conservación                | Criterio                                      |
+| --------------------------------- | ------------------------------------ | --------------------------------------------- |
+| Analítica web (GA4)               | 14 meses                             | Configuración estándar GA4 + anonimización IP |
+| Newsletter (suscriptores activos) | Mientras dure suscripción + 12 meses | Baja = supresión                              |
+| Newsletter (bajas)                | 12 meses tras baja                   | Supresión automática                          |
+| Formulario contacto               | 12 meses tras resolución             | Supresión automática                          |
+| Comentarios                       | Mientras publicados + 12 meses       | Supresión si se elimina comentario            |
+| Logs servidor (IP, acceso)        | 30 días                              | Rotación automática logs                      |
+| Backups                           | 30 días                              | Rotación automática                           |
 
 **Supresión**: Procedimiento automático (scripts) + verificación manual trimestral.
 
@@ -182,6 +191,7 @@ No está nombrada la figura de DPO (no obligatorio para esta actividad). El resp
 ## ANEXO: INFORMACIÓN ESPECÍFICA POR FORMULARIO (Capa 2 - Texto bajo cada formulario)
 
 ### Formulario Newsletter:
+
 > **Responsable**: [Tu Nombre]  
 > **Finalidad**: Enviar newsletter semanal con análisis, ofertas y trucos.  
 > **Legitimación**: Tu consentimiento (casilla abajo).  
@@ -191,6 +201,7 @@ No está nombrada la figura de DPO (no obligatorio para esta actividad). El resp
 > ☐ **Acepto recibir la newsletter** (puedo darme de baja en cualquier email).
 
 ### Formulario Contacto:
+
 > **Responsable**: [Tu Nombre]  
 > **Finalidad**: Responder a tu consulta.  
 > **Legitimación**: Tu consentimiento al enviarnos el formulario.  
@@ -201,6 +212,7 @@ No está nombrada la figura de DPO (no obligatorio para esta actividad). El resp
 ---
 
 **NOTA IMPORTANTE**: Este documento es un **borrador genérico**. Debe ser **revisado y adaptado por un abogado o asesor legal (DPO externo o despacho especializado)** antes de su publicación para asegurar cumplimiento total con:
+
 - Tu estructura jurídica exacta (autónomo, SL, etc.)
 - Herramientas concretas que uses (verificar cada encargado de tratamiento)
 - Flujos reales de datos en tu implementación técnica

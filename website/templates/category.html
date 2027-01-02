@@ -1,305 +1,371 @@
-{% extends "base.html" %}
-
-{% block content %}
+{% extends "base.html" %} {% block content %}
 <!-- Breadcrumb -->
 <nav class="breadcrumb" aria-label="Ruta de navegación">
-    <div class="container">
-        <ol class="breadcrumb-list">
-            <li><a href="/">Inicio</a></li>
-            <li><a href="/categorias">Categorías</a></li>
-            <li aria-current="page">{{ category.name }}</li>
-        </ol>
-    </div>
+  <div class="container">
+    <ol class="breadcrumb-list">
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/categorias">Categorías</a></li>
+      <li aria-current="page">{{ category.name }}</li>
+    </ol>
+  </div>
 </nav>
 
 <!-- Category Header -->
 <header class="category-header" aria-labelledby="category-title">
-    <div class="container">
-        <div class="category-header-content">
-            <div class="category-icon-large" aria-hidden="true">{{ category.icon }}</div>
-            <h1 id="category-title" class="category-title">{{ category.name }}</h1>
-            <p class="category-description">{{ category.description }}</p>
-            <p class="category-meta">{{ category.product_count }} productos analizados • {{ category.guides_count }} guías de compra</p>
-        </div>
+  <div class="container">
+    <div class="category-header-content">
+      <div class="category-icon-large" aria-hidden="true">{{ category.icon }}</div>
+      <h1 id="category-title" class="category-title">{{ category.name }}</h1>
+      <p class="category-description">{{ category.description }}</p>
+      <p class="category-meta">
+        {{ category.product_count }} productos analizados • {{ category.guides_count }} guías de
+        compra
+      </p>
     </div>
+  </div>
 </header>
 
 <!-- Category Navigation -->
 <nav class="category-nav" aria-label="Navegación de la categoría">
-    <div class="container">
-        <div class="category-nav-tabs">
-            <a href="#mejores" class="nav-tab active" data-tab="mejores">Los Mejores</a>
-            <a href="#guias" class="nav-tab" data-tab="guias">Guías de Compra</a>
-            <a href="#comparativas" class="nav-tab" data-tab="comparativas">Comparativas</a>
-            <a href="#faq" class="nav-tab" data-tab="faq">Preguntas Frecuentes</a>
-        </div>
+  <div class="container">
+    <div class="category-nav-tabs">
+      <a href="#mejores" class="nav-tab active" data-tab="mejores">Los Mejores</a>
+      <a href="#guias" class="nav-tab" data-tab="guias">Guías de Compra</a>
+      <a href="#comparativas" class="nav-tab" data-tab="comparativas">Comparativas</a>
+      <a href="#faq" class="nav-tab" data-tab="faq">Preguntas Frecuentes</a>
     </div>
+  </div>
 </nav>
 
 <div class="container">
-    <div class="category-layout">
-        <!-- Main Content -->
-        <main class="category-main" role="main">
-            <!-- Top Picks -->
-            <section id="mejores" class="category-section" aria-labelledby="top-picks-title">
-                <header class="section-header">
-                    <h2 id="top-picks-title" class="section-title">Los Mejores {{ category.name }} de {{ current_year }}</h2>
-                    <p class="section-subtitle">Nuestras recomendaciones principales tras analizar {{ category.analyzed_count }}+ modelos</p>
-                </header>
-                
-                <!-- Best Overall -->
-                {% if category.best_overall %}
-                <article class="top-pick-card best-overall">
-                    <div class="top-pick-badge">🏆 Mejor en General</div>
-                    <div class="top-pick-grid">
-                        <div class="top-pick-image" aria-hidden="true">
-                            <svg viewBox="0 0 300 200" fill="none" stroke="#e5e7eb" stroke-width="2">
-                                <rect x="10" y="10" width="280" height="180" rx="8"/>
-                                <text x="150" y="95" text-anchor="middle" font-size="14" fill="#9ca3af">{{ category.best_overall.image_alt }}</text>
-                            </svg>
-                            <div class="top-pick-score">{{ category.best_overall.rating }}/5</div>
-                        </div>
-                        <div class="top-pick-content">
-                            <h3>{{ category.best_overall.name }}</h3>
-                            <p class="top-pick-summary">{{ category.best_overall.summary }}</p>
-                            <div class="top-pick-specs">
-                                {% for spec in category.best_overall.key_specs %}
-                                <span class="spec-tag">{{ spec }}</span>
-                                {% endfor %}
-                            </div>
-                            <div class="top-pick-pros-cons">
-                                <div class="mini-pros">
-                                    <strong>✓</strong> {{ category.best_overall.top_pro }}
-                                </div>
-                                <div class="mini-cons">
-                                    <strong>✗</strong> {{ category.best_overall.top_con }}
-                                </div>
-                            </div>
-                            <div class="top-pick-actions">
-                                <a href="{{ category.best_overall.review_url }}" class="btn btn-primary">Leer Análisis Completo</a>
-                                <a href="{{ category.best_overall.affiliate_url }}" class="btn btn-secondary" target="_blank" rel="nofollow sponsored">Ver Precio</a>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-                {% endif %}
-                
-                <!-- Other Top Picks -->
-                <div class="top-picks-grid">
-                    {% for pick in category.other_picks %}
-                    <article class="top-pick-card">
-                        <div class="top-pick-badge">{{ pick.badge }}</div>
-                        <div class="top-pick-grid">
-                            <div class="top-pick-image" aria-hidden="true">
-                                <svg viewBox="0 0 200 150" fill="none" stroke="#e5e7eb" stroke-width="1.5">
-                                    <rect x="5" y="5" width="190" height="140" rx="6"/>
-                                    <text x="100" y="75" text-anchor="middle" font-size="12" fill="#9ca3af">{{ pick.image_alt }}</text>
-                                </svg>
-                                <div class="top-pick-score">{{ pick.rating }}/5</div>
-                            </div>
-                            <div class="top-pick-content">
-                                <h3>{{ pick.name }}</h3>
-                                <p class="top-pick-summary">{{ pick.summary }}</p>
-                                <div class="top-pick-specs">
-                                    {% for spec in pick.key_specs %}
-                                    <span class="spec-tag">{{ spec }}</span>
-                                    {% endfor %}
-                                </div>
-                                <div class="top-pick-actions">
-                                    <a href="{{ pick.review_url }}" class="btn btn-sm btn-outline">Ver Análisis</a>
-                                    <a href="{{ pick.affiliate_url }}" class="btn btn-sm btn-primary" target="_blank" rel="nofollow sponsored">Ver Precio</a>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-                    {% endfor %}
-                </div>
-            </section>
-            
-            <!-- Buying Guides -->
-            <section id="guias" class="category-section" aria-labelledby="guides-title">
-                <header class="section-header">
-                    <h2 id="guides-title" class="section-title">Guías de Compra</h2>
-                    <p class="section-subtitle">Aprende a elegir el mejor {{ category.name.lower() }} para tus necesidades</p>
-                </header>
-                <div class="guides-grid">
-                    {% for guide in category.guides %}
-                    <article class="guide-card">
-                        <div class="guide-image" aria-hidden="true">
-                            <svg viewBox="0 0 300 180" fill="none" stroke="#e5e7eb" stroke-width="1.5">
-                                <rect x="10" y="10" width="280" height="160" rx="8"/>
-                                <text x="150" y="90" text-anchor="middle" font-size="14" fill="#9ca3af">Guía: {{ guide.title }}</text>
-                            </svg>
-                        </div>
-                        <div class="guide-content">
-                            <span class="guide-type">{{ guide.type }}</span>
-                            <h3 class="guide-title">{{ guide.title }}</h3>
-                            <p class="guide-excerpt">{{ guide.excerpt }}</p>
-                            <div class="guide-meta">
-                                <time datetime="{{ guide.date }}">{{ guide.formatted_date }}</time>
-                                <span class="guide-read-time">{{ guide.read_time }} min</span>
-                            </div>
-                            <a href="{{ guide.url }}" class="guide-link" aria-label="Leer guía: {{ guide.title }}">
-                                Leer guía
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                                    <path d="M5 12h14M12 5l7 7-7 7"/>
-                                </svg>
-                            </a>
-                        </div>
-                    </article>
-                    {% endfor %}
-                </div>
-            </section>
-            
-            <!-- Comparisons -->
-            <section id="comparativas" class="category-section" aria-labelledby="comparisons-title">
-                <header class="section-header">
-                    <h2 id="comparisons-title" class="section-title">Comparativas Directas</h2>
-                    <p class="section-subtitle">Enfrentamientos cara a cara entre los modelos más populares</p>
-                </header>
-                <div class="comparisons-list">
-                    {% for comp in category.comparisons %}
-                    <article class="comparison-card">
-                        <div class="comparison-products">
-                            <div class="comp-product winner">
-                                <span class="comp-label">Ganador</span>
-                                <h4>{{ comp.winner }}</h4>
-                                <div class="comp-score">{{ comp.winner_score }}/5</div>
-                            </div>
-                            <div class="comp-vs">vs</div>
-                            <div class="comp-product">
-                                <h4>{{ comp.runner_up }}</h4>
-                                <div class="comp-score">{{ comp.runner_up_score }}/5</div>
-                            </div>
-                        </div>
-                        <p class="comparison-verdict">{{ comp.verdict }}</p>
-                        <a href="{{ comp.url }}" class="btn btn-sm btn-outline">Ver Comparativa Completa</a>
-                    </article>
-                    {% endfor %}
-                </div>
-            </section>
-            
-            <!-- FAQ -->
-            <section id="faq" class="category-section" aria-labelledby="faq-title">
-                <header class="section-header">
-                    <h2 id="faq-title" class="section-title">Preguntas Frecuentes sobre {{ category.name }}</h2>
-                </header>
-                <div class="faq-list">
-                    {% for faq in category.faqs %}
-                    <details class="faq-item">
-                        <summary>{{ faq.question }}</summary>
-                        <p>{{ faq.answer }}</p>
-                    </details>
-                    {% endfor %}
-                </div>
-            </section>
-        </main>
-        
-        <!-- Sidebar -->
-        <aside class="category-sidebar" aria-label="Filtros y recursos">
-            <!-- Filter Widget -->
-            <div class="sidebar-widget filter-widget">
-                <h3>Filtrar Productos</h3>
-                <form class="filter-form" id="filter-form">
-                    <div class="filter-group">
-                        <label for="filter-price">Rango de Precio</label>
-                        <div class="price-range">
-                            <input type="range" id="price-min" min="0" max="{{ category.max_price }}" value="0" aria-label="Precio mínimo">
-                            <input type="range" id="price-max" min="0" max="{{ category.max_price }}" value="{{ category.max_price }}" aria-label="Precio máximo">
-                            <div class="price-inputs">
-                                <input type="number" id="price-min-input" value="0" min="0" max="{{ category.max_price }}">
-                                <span>–</span>
-                                <input type="number" id="price-max-input" value="{{ category.max_price }}" min="0" max="{{ category.max_price }}">
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="filter-group">
-                        <label>Tipo</label>
-                        <div class="checkbox-group">
-                            {% for type in category.types %}
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="type" value="{{ type.slug }}">
-                                <span>{{ type.name }}</span>
-                            </label>
-                            {% endfor %}
-                        </div>
-                    </div>
-                    
-                    <div class="filter-group">
-                        <label>Marca</label>
-                        <div class="checkbox-group">
-                            {% for brand in category.top_brands %}
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="brand" value="{{ brand.slug }}">
-                                <span>{{ brand.name }}</span>
-                            </label>
-                            {% endfor %}
-                        </div>
-                    </div>
-                    
-                    <button type="button" class="btn btn-primary btn-block" id="apply-filters">Aplicar Filtros</button>
-                    <button type="button" class="btn btn-secondary btn-block" id="clear-filters">Limpiar</button>
-                </form>
-            </div>
-            
-            <!-- Quick Links -->
-            <div class="sidebar-widget quick-links">
-                <h3>Accesos Rápidos</h3>
-                <ul>
-                    <li><a href="#mejores">🏆 Los Mejores</a></li>
-                    <li><a href="#guias">📖 Guías de Compra</a></li>
-                    <li><a href="#comparativas">⚔️ Comparativas</a></li>
-                    <li><a href="#faq">❓ Preguntas Frecuentes</a></li>
-                </ul>
-            </div>
-            
-            <!-- Newsletter -->
-            <div class="sidebar-widget newsletter-widget">
-                <h3>Las Mejores Ofertas</h3>
-                <p>Recibe alertas de precio y ofertas exclusivas de {{ category.name.lower() }}.</p>
-                <form class="newsletter-form" action="/gracias" method="POST" data-netlify="true" name="newsletter">
-                    <input type="hidden" name="form-name" value="newsletter">
-                    <input type="hidden" name="category" value="{{ category.slug }}">
-                    <input type="email" name="email" placeholder="tu@email.com" required>
-                    <button type="submit" class="btn btn-primary btn-block">Suscribirme</button>
-                </form>
-            </div>
-        </aside>
-    </div>
-</div>
-{% endblock %}
+  <div class="category-layout">
+    <!-- Main Content -->
+    <main class="category-main" role="main">
+      <!-- Top Picks -->
+      <section id="mejores" class="category-section" aria-labelledby="top-picks-title">
+        <header class="section-header">
+          <h2 id="top-picks-title" class="section-title">
+            Los Mejores {{ category.name }} de {{ current_year }}
+          </h2>
+          <p class="section-subtitle">
+            Nuestras recomendaciones principales tras analizar {{ category.analyzed_count }}+
+            modelos
+          </p>
+        </header>
 
-{% block scripts %}
+        <!-- Best Overall -->
+        {% if category.best_overall %}
+        <article class="top-pick-card best-overall">
+          <div class="top-pick-badge">🏆 Mejor en General</div>
+          <div class="top-pick-grid">
+            <div class="top-pick-image" aria-hidden="true">
+              <svg viewBox="0 0 300 200" fill="none" stroke="#e5e7eb" stroke-width="2">
+                <rect x="10" y="10" width="280" height="180" rx="8" />
+                <text x="150" y="95" text-anchor="middle" font-size="14" fill="#9ca3af">
+                  {{ category.best_overall.image_alt }}
+                </text>
+              </svg>
+              <div class="top-pick-score">{{ category.best_overall.rating }}/5</div>
+            </div>
+            <div class="top-pick-content">
+              <h3>{{ category.best_overall.name }}</h3>
+              <p class="top-pick-summary">{{ category.best_overall.summary }}</p>
+              <div class="top-pick-specs">
+                {% for spec in category.best_overall.key_specs %}
+                <span class="spec-tag">{{ spec }}</span>
+                {% endfor %}
+              </div>
+              <div class="top-pick-pros-cons">
+                <div class="mini-pros"><strong>✓</strong> {{ category.best_overall.top_pro }}</div>
+                <div class="mini-cons"><strong>✗</strong> {{ category.best_overall.top_con }}</div>
+              </div>
+              <div class="top-pick-actions">
+                <a href="{{ category.best_overall.review_url }}" class="btn btn-primary"
+                  >Leer Análisis Completo</a
+                >
+                <a
+                  href="{{ category.best_overall.affiliate_url }}"
+                  class="btn btn-secondary"
+                  target="_blank"
+                  rel="nofollow sponsored"
+                  >Ver Precio</a
+                >
+              </div>
+            </div>
+          </div>
+        </article>
+        {% endif %}
+
+        <!-- Other Top Picks -->
+        <div class="top-picks-grid">
+          {% for pick in category.other_picks %}
+          <article class="top-pick-card">
+            <div class="top-pick-badge">{{ pick.badge }}</div>
+            <div class="top-pick-grid">
+              <div class="top-pick-image" aria-hidden="true">
+                <svg viewBox="0 0 200 150" fill="none" stroke="#e5e7eb" stroke-width="1.5">
+                  <rect x="5" y="5" width="190" height="140" rx="6" />
+                  <text x="100" y="75" text-anchor="middle" font-size="12" fill="#9ca3af">
+                    {{ pick.image_alt }}
+                  </text>
+                </svg>
+                <div class="top-pick-score">{{ pick.rating }}/5</div>
+              </div>
+              <div class="top-pick-content">
+                <h3>{{ pick.name }}</h3>
+                <p class="top-pick-summary">{{ pick.summary }}</p>
+                <div class="top-pick-specs">
+                  {% for spec in pick.key_specs %}
+                  <span class="spec-tag">{{ spec }}</span>
+                  {% endfor %}
+                </div>
+                <div class="top-pick-actions">
+                  <a href="{{ pick.review_url }}" class="btn btn-sm btn-outline">Ver Análisis</a>
+                  <a
+                    href="{{ pick.affiliate_url }}"
+                    class="btn btn-sm btn-primary"
+                    target="_blank"
+                    rel="nofollow sponsored"
+                    >Ver Precio</a
+                  >
+                </div>
+              </div>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+
+      <!-- Buying Guides -->
+      <section id="guias" class="category-section" aria-labelledby="guides-title">
+        <header class="section-header">
+          <h2 id="guides-title" class="section-title">Guías de Compra</h2>
+          <p class="section-subtitle">
+            Aprende a elegir el mejor {{ category.name.lower() }} para tus necesidades
+          </p>
+        </header>
+        <div class="guides-grid">
+          {% for guide in category.guides %}
+          <article class="guide-card">
+            <div class="guide-image" aria-hidden="true">
+              <svg viewBox="0 0 300 180" fill="none" stroke="#e5e7eb" stroke-width="1.5">
+                <rect x="10" y="10" width="280" height="160" rx="8" />
+                <text x="150" y="90" text-anchor="middle" font-size="14" fill="#9ca3af">
+                  Guía: {{ guide.title }}
+                </text>
+              </svg>
+            </div>
+            <div class="guide-content">
+              <span class="guide-type">{{ guide.type }}</span>
+              <h3 class="guide-title">{{ guide.title }}</h3>
+              <p class="guide-excerpt">{{ guide.excerpt }}</p>
+              <div class="guide-meta">
+                <time datetime="{{ guide.date }}">{{ guide.formatted_date }}</time>
+                <span class="guide-read-time">{{ guide.read_time }} min</span>
+              </div>
+              <a
+                href="{{ guide.url }}"
+                class="guide-link"
+                aria-label="Leer guía: {{ guide.title }}"
+              >
+                Leer guía
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+
+      <!-- Comparisons -->
+      <section id="comparativas" class="category-section" aria-labelledby="comparisons-title">
+        <header class="section-header">
+          <h2 id="comparisons-title" class="section-title">Comparativas Directas</h2>
+          <p class="section-subtitle">
+            Enfrentamientos cara a cara entre los modelos más populares
+          </p>
+        </header>
+        <div class="comparisons-list">
+          {% for comp in category.comparisons %}
+          <article class="comparison-card">
+            <div class="comparison-products">
+              <div class="comp-product winner">
+                <span class="comp-label">Ganador</span>
+                <h4>{{ comp.winner }}</h4>
+                <div class="comp-score">{{ comp.winner_score }}/5</div>
+              </div>
+              <div class="comp-vs">vs</div>
+              <div class="comp-product">
+                <h4>{{ comp.runner_up }}</h4>
+                <div class="comp-score">{{ comp.runner_up_score }}/5</div>
+              </div>
+            </div>
+            <p class="comparison-verdict">{{ comp.verdict }}</p>
+            <a href="{{ comp.url }}" class="btn btn-sm btn-outline">Ver Comparativa Completa</a>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="category-section" aria-labelledby="faq-title">
+        <header class="section-header">
+          <h2 id="faq-title" class="section-title">
+            Preguntas Frecuentes sobre {{ category.name }}
+          </h2>
+        </header>
+        <div class="faq-list">
+          {% for faq in category.faqs %}
+          <details class="faq-item">
+            <summary>{{ faq.question }}</summary>
+            <p>{{ faq.answer }}</p>
+          </details>
+          {% endfor %}
+        </div>
+      </section>
+    </main>
+
+    <!-- Sidebar -->
+    <aside class="category-sidebar" aria-label="Filtros y recursos">
+      <!-- Filter Widget -->
+      <div class="sidebar-widget filter-widget">
+        <h3>Filtrar Productos</h3>
+        <form class="filter-form" id="filter-form">
+          <div class="filter-group">
+            <label for="filter-price">Rango de Precio</label>
+            <div class="price-range">
+              <input
+                type="range"
+                id="price-min"
+                min="0"
+                max="{{ category.max_price }}"
+                value="0"
+                aria-label="Precio mínimo"
+              />
+              <input
+                type="range"
+                id="price-max"
+                min="0"
+                max="{{ category.max_price }}"
+                value="{{ category.max_price }}"
+                aria-label="Precio máximo"
+              />
+              <div class="price-inputs">
+                <input
+                  type="number"
+                  id="price-min-input"
+                  value="0"
+                  min="0"
+                  max="{{ category.max_price }}"
+                />
+                <span>–</span>
+                <input
+                  type="number"
+                  id="price-max-input"
+                  value="{{ category.max_price }}"
+                  min="0"
+                  max="{{ category.max_price }}"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label>Tipo</label>
+            <div class="checkbox-group">
+              {% for type in category.types %}
+              <label class="checkbox-label">
+                <input type="checkbox" name="type" value="{{ type.slug }}" />
+                <span>{{ type.name }}</span>
+              </label>
+              {% endfor %}
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label>Marca</label>
+            <div class="checkbox-group">
+              {% for brand in category.top_brands %}
+              <label class="checkbox-label">
+                <input type="checkbox" name="brand" value="{{ brand.slug }}" />
+                <span>{{ brand.name }}</span>
+              </label>
+              {% endfor %}
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-block" id="apply-filters">
+            Aplicar Filtros
+          </button>
+          <button type="button" class="btn btn-secondary btn-block" id="clear-filters">
+            Limpiar
+          </button>
+        </form>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="sidebar-widget quick-links">
+        <h3>Accesos Rápidos</h3>
+        <ul>
+          <li><a href="#mejores">🏆 Los Mejores</a></li>
+          <li><a href="#guias">📖 Guías de Compra</a></li>
+          <li><a href="#comparativas">⚔️ Comparativas</a></li>
+          <li><a href="#faq">❓ Preguntas Frecuentes</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="sidebar-widget newsletter-widget">
+        <h3>Las Mejores Ofertas</h3>
+        <p>Recibe alertas de precio y ofertas exclusivas de {{ category.name.lower() }}.</p>
+        <form class="newsletter-form" action="https://formspree.io/f/xxxxxxx" method="POST">
+          <input type="hidden" name="category" value="{{ category.slug }}" />
+          <input type="email" name="email" placeholder="tu@email.com" required />
+          <button type="submit" class="btn btn-primary btn-block">Suscribirme</button>
+        </form>
+        <p class="form-note"><small>Requiere configurar Formspree/endpoint real.</small></p>
+      </div>
+    </aside>
+  </div>
+</div>
+{% endblock %} {% block scripts %}
 <script>
-    // Tab navigation
-    document.addEventListener('DOMContentLoaded', function() {
-        const tabs = document.querySelectorAll('.nav-tab');
-        tabs.forEach(tab => {
-            tab.addEventListener('click', function(e) {
-                e.preventDefault();
-                tabs.forEach(t => t.classList.remove('active'));
-                this.classList.add('active');
-                const targetId = this.getAttribute('data-tab');
-                const target = document.getElementById(targetId);
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
-            });
-        });
-        
-        // Price range sync
-        const priceMin = document.getElementById('price-min');
-        const priceMax = document.getElementById('price-max');
-        const priceMinInput = document.getElementById('price-min-input');
-        const priceMaxInput = document.getElementById('price-max-input');
-        
-        if (priceMin && priceMax && priceMinInput && priceMaxInput) {
-            priceMin.addEventListener('input', () => priceMinInput.value = priceMin.value);
-            priceMax.addEventListener('input', () => priceMaxInput.value = priceMax.value);
-            priceMinInput.addEventListener('input', () => priceMin.value = priceMinInput.value);
-            priceMaxInput.addEventListener('input', () => priceMax.value = priceMaxInput.value);
+  // Tab navigation
+  document.addEventListener('DOMContentLoaded', function () {
+    const tabs = document.querySelectorAll('.nav-tab');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', function (e) {
+        e.preventDefault();
+        tabs.forEach((t) => t.classList.remove('active'));
+        this.classList.add('active');
+        const targetId = this.getAttribute('data-tab');
+        const target = document.getElementById(targetId);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
+      });
     });
+
+    // Price range sync
+    const priceMin = document.getElementById('price-min');
+    const priceMax = document.getElementById('price-max');
+    const priceMinInput = document.getElementById('price-min-input');
+    const priceMaxInput = document.getElementById('price-max-input');
+
+    if (priceMin && priceMax && priceMinInput && priceMaxInput) {
+      priceMin.addEventListener('input', () => (priceMinInput.value = priceMin.value));
+      priceMax.addEventListener('input', () => (priceMaxInput.value = priceMax.value));
+      priceMinInput.addEventListener('input', () => (priceMin.value = priceMinInput.value));
+      priceMaxInput.addEventListener('input', () => (priceMax.value = priceMaxInput.value));
+    }
+  });
 </script>
 {% endblock %}

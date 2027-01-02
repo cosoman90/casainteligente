@@ -45,11 +45,23 @@ ES_TODAY = f"{ES_MONTHS[date.today().month - 1]} {date.today().year}"
 INDEXNOW_KEY = "18e7b74bfa864a6285d568036d49b374"
 
 # Precios de referencia (cuando no están en la data). Editables.
+# Validados Amazon.es ene 2027 — actualizar antes de publicar.
+# Claves = último segmento de review_url (p.ej. /mejor-aspiradora-robot/roborock-s8-pro-ultra -> roborock-s8-pro-ultra)
 PRICE_HINT = {
-    "roborock-s8-pro-ultra": "1.199€",
-    "ninja-foodi-dual-zone": "~230€",
-    "dinamica-plus": "~550€",
-    "tado-termostato-v3": "~180€",
+    "roborock-s8-pro-ultra": "Agotada",
+    "xiaomi-x20-plus": "348,44€",
+    "cecotec-conga-9990": "267,30€",
+    "roborock-qrevo-edge-2": "499,99€",
+    "ninja-foodi-dual-zone": "206,52€",
+    "cosori-6-2l-ventana": "79,99€",
+    "ninja-foodi-horno-10-en-1": "299,00€",
+    "cecotec-cecofry-fantastik-4000": "79,00€",
+    "delonghi-dinamica-plus": "579,00€",
+    "delonghi-magnifica-s": "299,90€",
+    "delonghi-rivelia": "629,90€",
+    "tado-x-cableado-kit": "157,42€",
+    "sensor-fugas-agua": "Consultar precio",
+    "enchufes-inteligentes-pack": "9,25€",
 }
 
 with open(DATA_FILE, encoding="utf-8") as f:
@@ -545,6 +557,16 @@ def main():
     emit("/gracias", render("gracias.html", ctx))
 
     ctx = base_ctx("Página no encontrada", "La página que buscas no existe.", "/404")
+    # Guías index
+    ctx = base_ctx(
+        "Guías de Compra",
+        "Todas las guías de compra para elegir el mejor producto: aspiradoras robot, freidoras de aire, cafeteras superautomáticas y domótica.",
+        "/guias/",
+        current_page="guides",
+    )
+    ctx.update({"all_guides": all_guides()})
+    emit("/guias/", render("guias.html", ctx))
+
     emit("/404", render("404.html", ctx))
 
     # robots.txt + sitemap.xml
