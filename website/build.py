@@ -240,6 +240,12 @@ def md_to_html(text):
             items = "".join(f"<li>{_inline(c)}</li>" for c in cleaned)
             out.append(f"<ol>{items}</ol>")
             continue
+        # Blockquote
+        if all(l.startswith(">") for l in stripped):
+            cleaned = [l[1:].strip() for l in stripped]
+            content = " ".join(_inline(c) for c in cleaned)
+            out.append(f"<blockquote><p>{content}</p></blockquote>")
+            continue
         out.append(f"<p>{' '.join(_inline(l) for l in stripped)}</p>")
     return title, "\n".join(out)
 
