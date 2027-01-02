@@ -52,3 +52,33 @@ Previsión de equipo para montar/automatizar el negocio con coste 0€. Fuentes:
 
 ## Estado de memoria
 Servidores OpenViking y agentmemory caídos al 2027-01-02 — este archivo es el registro persistente. Cuando vuelvan, sincronizar con memoria de proyecto "casainteligente".
+
+## Ampliación 3 (verificado 2027-01-02): avatars, voz, newsletter y SEO
+
+| Herramienta | Plan gratis | Para qué sirve en el equipo | Notas |
+|---|---|---|---|
+| HeyGen | Free: 3 vídeos/mes, ≤1 min, hasta 1080p; + foto/video avatars y modelos de imagen (GPT Image, Nano Banana) incluidos | Presentador IA para explicar productos del nicho sin grabarte | Watermark en free; de pago desde ~$29/mes |
+| Synthesia Basic | Free: $0, 500 créditos/mes, 9 avatares, 10 min de vídeo Studio/mes | Vídeos corporativos/avatar IA gratis | Con marca de agua en free |
+| D-ID | Trial gratis con marca de agua (pantalla completa) | Presentadores IA | Minutos se reinician al mes; no acumula |
+| ElevenLabs | Free $0: 10k créditos/mes, 3 proyectos Studio; SIN licencia comercial | Voz IA (probar; no para monetizar) | Starter $6/mes da licencia comercial + clonación instantánea |
+| CapCut (voz ES) | Gratis | Voz en español sin coste ni watermark problemática | Recomendado frente a ElevenLabs free en vídeos monetizados |
+| Piper / Coqui TTS | 100% gratis (open source, local) | Voz local sin límite ni licencia | Requiere script/pip |
+| Suno | Tier gratis (créditos diarios; límites no verificados) | Música de fondo libre para vídeos | No usar músicas con copyright |
+| Brevo | Free 0€ (≈300 emails/día; confirmar límites en brevo.com/pricing) | Newsletter del blog (formularios) y SMTP transaccional | Alternativa a Netlify Forms en Pages |
+| Copy.ai | Sin plan gratis claro (solo Chat para equipos pequeños) | Copy de anuncios | Valorar solo de pago |
+| Make | Free: 1.000 créditos/mes, 2 escenarios activos, intervalo mín. 15 min | Automatizar: RSS→redes, alertas precio, métricas | Ya usado en automatización del blog |
+| Ubersuggest / AnswerThePublic | Límites gratuitos muy bajos/bloqueado en fetch | Ideas de keywords | Complementa Google Keyword Planner |
+
+### Flujo actualizado del equipo (v2 — con avatar y newsletter)
+1. **Idea/guion** → Gemini free (o Claude/ChatGPT free)
+2. **Clip** → PixVerse (30 créditos/día) o Hailuo H3 (imagen de referencia)
+3. **Avatar opcional** → HeyGen free (3 vídeos de 1 min)
+4. **Voz** → CapCut voz ES gratis (o Piper local); ElevenLabs free solo para pruebas
+5. **Corte final 9:16** → CapCut (estructura, subtítulos quemados)
+6. **Publicar** → TikTok / Reels / Shorts + Buffer/Meta Suite
+7. **Newsletter** → Brevo free (formularios del blog)
+8. **Métricas/alertas** → Make 1.000 créditos/mes + Apps Script (Code.gs)
+9. **SEO** → GSC + Keyword Planner + expansión 2 (ya en este doc)
+
+### Estado memoria (2027-01-02)
+OpenViking (127.0.0.1:1933/mcp) y agentmemory (localhost:3111) caídos — este archivo es el registro persistente. Cuando vuelvan, sincronizar con la memoria del proyecto "casainteligente".
