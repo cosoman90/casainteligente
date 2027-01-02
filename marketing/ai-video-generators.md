@@ -30,3 +30,22 @@ Guión (`ai-video-scripts.md`) → generar tomas en Pika Free (o Hailuo) → voz
 
 - Ningún generador de esta lista ha sido probado aún con una cuenta real de este proyecto; los claims de créditos diarios de Hailuo/Kling son históricos y pueden haber cambiado.
 - Los precios cambian con frecuencia — revalidar la página de pricing el día de uso.
+
+## Ampliación (verificado 2027-01-02): alternativas gratis en crecimiento
+
+| Herramienta | Plan gratis | Notas verificadas |
+|---|---|---|
+| **PixVerse** (pixverse.ai) | 60 créditos al registrarse + **30 créditos gratis cada día** (no acumulan, caducan fin del día UTC) | Modelo V7 (ELO 1209, #1 en Artificial Analysis); salida básica 540p + marca de agua en free; campañas "PixVerse Earn" para ganar créditos compartidos. Muy buen ratio calidad/gratis. |
+| **Hailuo AI / MiniMax H3** (hailuoai.video) | Uso gratis con referencias (Omni Reference); H3 "LIVE NOW" | Calidad top-tier según web; sin login complejo; ideal para tomas cortas con referencia de imagen. |
+| **CapCut** (capcut.com) | Gratis (EUR0): Seedance 2.0 Mini, Veo3 Fast, plantillas IA, edición básica + prueba 7 días de Pro | "AI video maker" desde guion → escenas con avatar/voz/subtítulos; exporta con resolución básica. Integración ChatGPT via plugin. |
+| **LTX Studio** (ltx.io) | Gratis (web, no open-source) + LTX-2.5 open-weight en HF/GitHub (32GB+ VRAM) | Storyboard + guion + timeline; créditos gratis limitados; versión open-source para self-host. |
+| **Vidu** (vidu.com) | Plan gratis (SPA, no extraíble al 2027-01-02) | Modelos Q1/Q2; créditos diarios en free según comunidad. |
+| **Google Flow (Veo 3.1)** (flow.google.com) | Requiere cuenta Google; cuota gratis limitada según cuenta/región | Veo 3.1 calidad muy alta; acceso gratis restringido, verificar en tu cuenta. |
+| **Pika 2.5** | 0 créditos en la cuenta actual | Mantener como alternativa; Free $0 sin marca de agua según su pricing. |
+
+### Recomendación práctica
+1. **PixVerse** — mejor balance calidad (V7) + 30 créditos/día gratis → producción diaria sin coste.
+2. **CapCut** — pipeline "guion → vídeo con voz y subtítulos" sin saber editar; exporta 9:16 nativo.
+3. **Hailuo/H3** — clips de 4-6s de alta calidad para inserts de producto.
+4. **LTX Studio** — storyboards y consistencia de personaje/escena.
+Flujo sugerido: guion (ai-video-scripts.md) → CapCut (estructura + voz IA ES) o PixVerse (clips) → CapCut export → publicar con etiqueta "Vídeo generado con IA" + divulgación afiliado.
