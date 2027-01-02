@@ -49,3 +49,21 @@ Guión (`ai-video-scripts.md`) → generar tomas en Pika Free (o Hailuo) → voz
 3. **Hailuo/H3** — clips de 4-6s de alta calidad para inserts de producto.
 4. **LTX Studio** — storyboards y consistencia de personaje/escena.
 Flujo sugerido: guion (ai-video-scripts.md) → CapCut (estructura + voz IA ES) o PixVerse (clips) → CapCut export → publicar con etiqueta "Vídeo generado con IA" + divulgación afiliado.
+
+## Ampliación 2 (verificado 2027-01-02): más IA gratis en crecimiento
+
+| Herramienta | Plan gratis | Notas verificadas |
+|---|---|---|
+| **Pollo AI** (pollo.ai) | Gratis para empezar; Pollo MCP: hasta 4 vídeos / 20 imágenes gratis | Suite video+imagen+avatar+audio; multi-modelo (Kling, Seedance, Veo, Sora, Hailuo, Wan) en un solo sitio; Marketing Studio (UGC/ads/product videos) y plantillas para e-commerce; 10M+ usuarios según web. Ideal para anuncios de afiliados. |
+| **Krea** (krea.ai) | Free Plan (USD 0) — imágenes, vídeo, upscaler, lienzo realtime | Seedance 2.5/MiniMax H3/Kling/Veo integrados; LoRA para consistencia de marca; plugins PS/PR/AE/Blender; MCP y API. Mejor para imágenes de producto + thumbnails. |
+| **Leonardo.ai** (leonardo.ai) | Tier gratis (créditos/ tokens diarios) | Imágenes de alta calidad + vídeo (Motion), upscaler universal, editor; FLUX 3 Image. Bueno para gráficos de blog y pines Pinterest. |
+| **Haiper** (haiper.ai) | SPA no extraíble al 2027-01-02 | Verificar créditos gratis al entrar; orientado a clips cortos. |
+| **DeepAI** (deepai.org) | Chat y herramientas gratis online | Útil para borradores rápidos; calidad menor que los modelos top. |
+
+### Stack gratis recomendado para Casainteligente
+1. **CapCut** — producción final (montaje, voz ES, subtítulos) 9:16.
+2. **PixVerse** — clips IA diarios (30 créditos/día).
+3. **Pollo AI Marketing Studio** — anuncios UGC/product video para apps de afiliados.
+4. **Krea / Leonardo** — imágenes de producto, thumbnails, creatividades Pinterest/blog.
+5. **Hailuo H3** — inserts de alta calidad con imagen de referencia.
+6. **Gemini/Perplexity free** — borradores de guion y validación de FAQs (ya en workflows.md).
